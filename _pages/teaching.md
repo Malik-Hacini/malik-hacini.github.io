@@ -35,5 +35,5 @@ I prepared and conducted oral examinations (*colles*) for second-year ECG studen
 
 I gave oral examinations in mathematics to first- and second-year students in the ECT preparatory programme.
 
-[Learning resources →]({{ '/resources/' | relative_url }})
+[Learning Resources →]({{ '/resources/' | relative_url }})
 {: #learning-resources .download }
