@@ -31,9 +31,9 @@ template changes. Restart it after editing `_config.yml`.
 
 ## Publish
 
-The Pages workflow runs manually. When ready, choose **GitHub Actions** in
-**Settings → Pages**, then run **Publish to GitHub Pages** from **Actions**
-on `main`. The user site URL is `https://malik-hacini.github.io/`.
+Every push to `main` builds and deploys [the site](https://malik-hacini.github.io/).
+Use `gh run list --workflow pages.yml` to check the latest deployment.
+To redeploy without a new commit, run `gh workflow run pages.yml --ref main`.
 
 ## Credits
 
