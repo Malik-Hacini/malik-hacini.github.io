@@ -1,48 +1,56 @@
-YouTube channels:
+# Include searchable tags for every new resource, including aliases and topic keywords.
+Mathematics:
   - title: 3Blue1Brown
     type: Channel
+    tags: [YouTube, Grant Sanderson, 3b1b, visualization, linear algebra, calculus, neural networks, probability, animation]
     url: https://www.youtube.com/@3blue1brown
   - title: Mathemaniac
     type: Channel
+    tags: [YouTube, visual proofs, geometry, analysis, calculus, algebra, mathematical intuition]
     url: https://www.youtube.com/@mathemaniac
   - title: Morphocular
     type: Channel
+    tags: [YouTube, visualization, topology, geometry, transformations, animation, mathematical intuition]
     url: https://www.youtube.com/@morphocular
   - title: Isomaths
     type: Channel
+    tags: [YouTube, Malik Hacini, intuition, proofs, symbolic reasoning, visualization, démonstrations, français]
     url: https://www.youtube.com/@Isomaths
     note: >-
       Isomaths is my own channel, heavily inspired by all the beautiful resources on this page.
       I focus on the transition from deep visual intuition to rigorous and insightful symbolic proofs.
-
-Mathematics and physics:
-  - title: La nature profonde de l'entropie 🌶️
-    author: Science4All
-    year: 2024
-    type: Video
-    url: https://www.youtube.com/watch?v=H71WR50stm4
-    youtube: H71WR50stm4
-    tags: [entropy, thermodynamics]
-    note: The best explanation of entropy I have seen to date
   - title: Visual Differential Geometry and Forms
     author: Tristan Needham
     year: 2021
     type: Book
+    tags: [VDGF, curvature, manifolds, differential forms, geodesics, Gauss-Bonnet, géométrie différentielle]
     url: https://www.vdgf.space/
-  - title: The Road to Reality
-    author: Roger Penrose
-    year: 2004
-    type: Book
-    url: https://www.penguin.co.uk/books/357292/the-road-to-reality-by-roger-penrose/9781446418208
   - title: Visual Complex Analysis
     author: Tristan Needham
     year: 1997
     type: Book
+    tags: [VCA, complex numbers, conformal maps, holomorphic functions, contour integration, analyse complexe]
     url: https://academic.oup.com/book/45765
+
+Physics:
+  - title: La nature profonde de l'entropie 🌶️
+    author: Science4All
+    year: 2024
+    type: Video
+    tags: [YouTube, entropy, thermodynamics, statistical mechanics, information theory, thermodynamique, Lê Nguyên Hoang, français]
+    url: https://www.youtube.com/watch?v=H71WR50stm4
+    note: The best explanation of entropy I have seen to date
+  - title: The Road to Reality
+    author: Roger Penrose
+    year: 2004
+    type: Book
+    tags: [mathematical physics, cosmology, relativity, quantum mechanics, spacetime, theoretical physics]
+    url: https://www.penguin.co.uk/books/357292/the-road-to-reality-by-roger-penrose/9781446418208
   - title: The Feynman Lectures on Physics
     author: Richard Feynman, Robert Leighton and Matthew Sands
     year: 1963–1965
     type: Book
+    tags: [mechanics, electromagnetism, quantum mechanics, thermodynamics, lectures, physique]
     url: https://www.feynmanlectures.caltech.edu/
 
 Philosophy of mathematics:
@@ -50,21 +58,25 @@ Philosophy of mathematics:
     author: David Bessis
     year: 2022
     type: Book
+    tags: [intuition, imagination, learning mathematics, creativity, mathematical thinking, apprentissage]
     url: https://www.seuil.com/ouvrage/mathematica-david-bessis/9782021493979
   - title: What’s a mathematician to do?
     author: William Thurston
     year: 2010
     type: Post
+    tags: [MathOverflow, contribution, understanding, clarity, mathematical community, research]
     url: https://mathoverflow.net/a/44213
   - title: On Proof and Progress in Mathematics
     author: William Thurston
     year: 1994
     type: Essay
+    tags: [proofs, communication, understanding, mathematical practice, rigor, démonstration]
     url: https://arxiv.org/abs/math/9404236
   - title: La Clef des Songes
     author: Alexandre Grothendieck
     year: 1987
     type: Book
+    tags: [La Clé des songes, dreams, spirituality, introspection, rêves, spiritualité]
     chapters:
       I–III: https://webusers.imj-prg.fr/~leila.schneps/grothendieckcircle/ClefI-II-III.pdf
       IV–V: https://webusers.imj-prg.fr/~leila.schneps/grothendieckcircle/ClefIV-V.pdf
@@ -73,19 +85,23 @@ Philosophy of mathematics:
     author: Alexandre Grothendieck
     year: 1983–1986
     type: Book
+    tags: [memoir, autobiography, discovery, creativity, mathematical community, recherche, création]
     url: https://webusers.imj-prg.fr/~leila.schneps/grothendieckcircle/RetSbis.pdf
   - title: La Valeur de la science
     author: Henri Poincaré
     year: 1905
     type: Book
+    tags: [philosophy of science, epistemology, intuition, logic, objectivity, épistémologie]
     url: https://fr.wikisource.org/wiki/La_Valeur_de_la_Science
   - title: La Science et l’Hypothèse
     author: Henri Poincaré
     year: 1902
     type: Book
+    tags: [philosophy of science, geometry, conventionalism, scientific method, hypotheses, géométrie]
     url: https://fr.wikisource.org/wiki/La_Science_et_l%E2%80%99Hypoth%C3%A8se
   - title: Essai philosophique sur les probabilités
     author: Pierre-Simon Laplace
     year: 1814
     type: Essay
+    tags: [probability, chance, determinism, uncertainty, inference, hasard, déterminisme]
     url: https://fr.wikisource.org/wiki/Essai_philosophique_sur_les_probabilit%C3%A9s

@@ -5,8 +5,7 @@ main:
     url: /publications/
   - title: Teaching
     url: /teaching/
-  - title: Recommendations
-    short: Resources
-    url: /recommendations/
+  - title: Resources
+    url: /resources/
   - title: CV
     url: /cv/

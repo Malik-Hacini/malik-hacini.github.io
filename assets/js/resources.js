@@ -42,7 +42,6 @@ function update() {
       const inFilter = !filter.value || item[key] === filter.value;
       item.row.hidden = !inFilter || !terms.every(term => item.text.includes(term));
       if (!item.row.hidden) matches++;
-      else item.row.querySelector('details[open]')?.removeAttribute('open');
     }
     section.hidden = matches === 0;
     count.textContent = matches;
@@ -63,18 +62,6 @@ order.onchange = () => {
     list.append(...sorted.map(item => item.row));
   }
 };
-
-for (const player of library.querySelectorAll('details')) {
-  player.hidden = false;
-  player.ontoggle = () => {
-    if (!player.open) return player.querySelector('iframe')?.remove();
-    const frame = document.createElement('iframe');
-    frame.title = player.closest('li').querySelector('a, strong').textContent;
-    frame.src = 'https://www.youtube-nocookie.com/embed/' + player.dataset.youtube;
-    frame.allowFullscreen = true;
-    player.append(frame);
-  };
-}
 
 search.oninput = filter.onchange = update;
 tools.hidden = false;

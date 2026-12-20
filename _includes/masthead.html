@@ -7,13 +7,7 @@
     <nav id="site-nav" aria-label="Main">
       {% for link in site.data.navigation.main %}
         <a class="masthead__menu-item" href="{{ link.url | relative_url }}"
-           {% if page.url == link.url %}aria-current="page"{% endif %}>
-          {% if link.short %}
-            <span class="full-title">{{ link.title }}</span><span class="short-title">{{ link.short }}</span>
-          {% else %}
-            {{ link.title }}
-          {% endif %}
-        </a>
+           {% if page.url == link.url %}aria-current="page"{% endif %}>{{ link.title }}</a>
       {% endfor %}
     </nav>
     <button id="theme-toggle" type="button" aria-label="Toggle dark mode">

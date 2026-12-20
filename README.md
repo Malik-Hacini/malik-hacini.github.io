@@ -22,10 +22,11 @@ template changes. Restart it after editing `_config.yml`.
 - Add dated announcements in `_includes/news.md`.
 - Write the introduction in `_pages/about.md`.
 - Edit `_pages/teaching.md` and `_pages/cv.md` directly.
-- Add recommendations in `_data/recommendations.yml`. Each heading is a collection.
-  Items appear in file order. Give each a `title`, `type` and `url`. Optional fields
-  include `author`, `year`, `note`, `tags` (a list) and `level`. For inline playback,
-  set `youtube` to the video ID or `videoseries?list=PLAYLIST_ID` for a playlist.
+- Add resources to `_data/resources.yml` under the relevant subject in display order.
+  Include `title`, `type`, `url` (or `chapters`) and `tags` for every entry.
+  Tags power search without appearing in the list. Include useful topic names,
+  abbreviations and French or English equivalents. Optional fields are `author`,
+  `year`, `note` and `level`.
 - Replace `files/malik-hacini-cv.pdf` separately when the PDF changes.
 - Add a Markdown file per paper in `_publications/`. Copy an existing record.
   Set `selected: true` to feature it on the homepage. The full list also
