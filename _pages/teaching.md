@@ -19,7 +19,7 @@ Tristan Needham, preface to [*Visual Complex Analysis*](https://academic.oup.com
 >
 > This reflects the fact that steadily over the last hundred years the honour of visual reasoning in mathematics has been besmirched. Although the great mathematicians have always been oblivious to such fashions, it is only recently that the “mathematician in the street” has picked up the gauntlet on behalf of geometry.
 
-## Teaching experience
+## Teaching Experience
 
 ### Lycée Champollion
 
@@ -36,7 +36,6 @@ I prepared and conducted oral examinations (*colles*) for second-year ECG studen
 I gave oral examinations in mathematics to first- and second-year students in the ECT preparatory programme.
 
 ## Learning Resources
-
 
 ### Mathematics and Physics
 

@@ -12,7 +12,7 @@ permalink: /cv/
 **Master’s in Pure Mathematics** · 2026–present
 : Sorbonne Université, Paris
 
-**Master’s in Applied Mathematics** · 2024–2026
+**Master’s in Applied Mathematics and Computer Science** · 2024–2028
 : Grenoble INP – Ensimag, Université Grenoble Alpes
 
 **BSc in Mathematics** · 2024–2025
@@ -21,7 +21,7 @@ permalink: /cv/
 **Scientific preparatory classes** · 2022–2024
 : La Prépa des INP, Toulouse · Mathematics and physics track
 
-## Research experience
+## Research Experience
 
 **Student researcher** · 2026–present
 : MAP5, Université Paris Cité and MIAT, INRAE Occitanie
@@ -38,10 +38,18 @@ Diffusion processes for graph learning, supervised by [Argyris Kalogeratos](http
 
 Spectral clustering, supervised by [Matthieu Jonckheere](https://matthieujonckheere.blogspot.com/).
 
-## Teaching
+## Teaching Experience
 
-- **Lycée Champollion** · Mathematics oral examiner, 2026
-- **Lycée Les Eaux Claires** · Mathematics oral examiner, 2024–2025
-- **Isomaths** · Educational content creator, 2024–present
+### Lycée Champollion
+
+**Mathematics oral examiner** · Grenoble, 2025–2026
+
+I prepared and conducted oral examinations (*colles*) for second-year ECG students in the advanced mathematics track. The problems cover analysis, linear algebra, probability and statistics.
+
+### Lycée Les Eaux Claires
+
+**Mathematics oral examiner** · Grenoble, 2024–2025
+
+I gave oral examinations in mathematics to first- and second-year students in the ECT preparatory programme.
 
 [Teaching materials]({{ '/teaching/' | relative_url }}) · [Publications]({{ '/publications/' | relative_url }})
