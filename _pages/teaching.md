@@ -36,21 +36,24 @@ I gave oral examinations in mathematics to first- and second-year students in th
 
 ## Learning Resources
 
-### Videos
+
+### Mathematics and Physics
+
+#### Videos
 
 - [3Blue1Brown](https://www.youtube.com/@3blue1brown)
 - [Mathemaniac](https://www.youtube.com/@mathemaniac)
 - [Morphocular](https://www.youtube.com/@morphocular)
 - [Isomaths]({{ site.author.youtube }}) is my own channel, heavily inspired by all the beautiful resources on this page. I focus on the transition from deep visual intuition to rigorous and insightful symbolic proofs.
 
-### Mathematics and Physics
+#### Books and Essays
 
 - 2021 · Tristan Needham, [*Visual Differential Geometry and Forms*](https://www.vdgf.space/)
 - 2004 · Roger Penrose, [*The Road to Reality*](https://www.penguin.co.uk/books/357292/the-road-to-reality-by-roger-penrose/9781446418208)
 - 1997 · Tristan Needham, [*Visual Complex Analysis*](https://academic.oup.com/book/45765)
 - 1963–1965 · Richard Feynman, Robert Leighton and Matthew Sands, [*The Feynman Lectures on Physics*](https://www.feynmanlectures.caltech.edu/)
 
-### Philosophy of mathematics
+### Philosophy of Mathematics
 
 - 2022 · David Bessis, [*Mathematica. Une aventure au cœur de nous-mêmes*](https://www.seuil.com/ouvrage/mathematica-david-bessis/9782021493979)
 - 2010 · William Thurston, [What’s a mathematician to do?](https://mathoverflow.net/a/44213)
