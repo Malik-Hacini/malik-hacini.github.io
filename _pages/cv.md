@@ -26,17 +26,17 @@ permalink: /cv/
 **Student researcher** · 2026–present
 : MAP5, Université Paris Cité and MIAT, INRAE Occitanie
 
-Riemannian splines for shape analysis and medical imaging, supervised by Joan Glaunès, Benjamin Charlier and Anton François.
+Riemannian splines for shape analysis and medical imaging, supervised by [Joan Glaunès](https://helios2.mi.parisdescartes.fr/~glaunes/), [Benjamin Charlier](https://miat.inrae.fr/bcharlier/) and [Anton François](https://antonfrancois.github.io/).
 
 **Research assistant** · 2025–present
 : Centre Borelli, ENS Paris-Saclay
 
-Diffusion processes for graph learning, supervised by Argyris Kalogeratos.
+Diffusion processes for graph learning, supervised by [Argyris Kalogeratos](https://kalogeratos.com/), in collaboration with Harry Sevi and [Gwendal Debaussart-Joniec](https://gwendal-debaussart.fr/).
 
 **Research assistant** · 2024
 : LAAS-CNRS, Toulouse
 
-Spectral clustering, supervised by Matthieu Jonckheere.
+Spectral clustering, supervised by [Matthieu Jonckheere](https://matthieujonckheere.blogspot.com/).
 
 ## Teaching
 
