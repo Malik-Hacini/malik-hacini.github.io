@@ -26,7 +26,7 @@ template changes. Restart it after editing `_config.yml`.
   The two most recent entries appear on the homepage. The full list also
   includes each paper’s Markdown summary.
 - Update profile links in `_config.yml` and the menu in `_data/navigation.yml`.
-- Regenerate the linked neural manifolds with `python _scripts/manifold.py` (NumPy and Pillow). The site build uses the committed PNG.
+- Regenerate the neural manifold illustration with `python _scripts/manifold.py` (NumPy and Pillow). The site build uses the committed PNG.
 
 ## Publish
 

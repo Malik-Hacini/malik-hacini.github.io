@@ -3,10 +3,20 @@ layout: default
 ---
 <div class="archive">
   <section class="intro">
-    <img src="{{ '/images/neural-manifold.png' | relative_url }}" class="manifold"
-         alt="Two intertwined loops of simulated neural activity, colored by position along each trajectory.">
-    <h1 class="page__title">{{ page.title }}</h1>
-    {{ content }}
+    <div>
+      <h1 class="page__title">{{ page.title }}</h1>
+      {{ content }}
+    </div>
+    <figure class="manifold">
+      <img src="{{ '/images/neural-manifold.png' | relative_url }}" width="1020" height="880"
+           alt="A dense cloud of simulated neural states traces a folded ring with a tall left lobe and a smaller right lobe.">
+      <figcaption>
+        Adapted for illustrative purposes from
+        <a href="https://www.biorxiv.org/content/10.1101/2024.02.28.582565v1.full-text"
+           title="Pezon, Schmutz &amp; Gerstner. Linking Neural Manifolds to Principles of Circuit Structure. bioRxiv, 2024.">Pezon et al. (2024)</a>
+        · <a href="https://creativecommons.org/licenses/by/4.0/" rel="license">CC BY 4.0</a>
+      </figcaption>
+    </figure>
   </section>
   <section>
     <div class="section-heading">
