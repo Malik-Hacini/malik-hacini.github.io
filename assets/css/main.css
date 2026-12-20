@@ -164,12 +164,15 @@ dt { margin-top: 1em; }
 dd { margin: 0; color: var(--global-text-color-light); }
 .intro {
   display: grid;
-  grid-template-columns: 1fr 40%;
-  gap: 1.2em;
-  margin-bottom: 2.4rem;
+  grid-template-columns: 1fr 38%;
+  align-items: center;
+  gap: 1.5rem;
+  margin-bottom: 1.8rem;
 }
+.intro p { text-wrap: pretty; }
+.intro p:last-child { margin-bottom: 0; }
 .manifold { margin: 0; text-align: center; }
-.manifold img { width: min(100%, 268px); height: auto; }
+.manifold img { display: block; width: min(100%, 228px); height: auto; margin: 0 auto .35rem; }
 .manifold figcaption {
   font-size: .9rem;
   line-height: 1.4;
@@ -177,9 +180,6 @@ dd { margin: 0; color: var(--global-text-color-light); }
   text-wrap: balance;
 }
 .manifold a { white-space: nowrap; }
-.intro h2 { font-size: 1.36rem; margin-top: 1.55em; }
-.intro ul { margin-block: .5em; }
-.intro li { padding-left: .2em; margin: .2em 0; }
 .news { margin-bottom: 2.4rem; }
 .news h2 {
   margin: 0 0 .6em;
@@ -247,7 +247,7 @@ dd { margin: 0; color: var(--global-text-color-light); }
   #main { grid-template-columns: 26% minmax(0, 1fr); gap: 5%; margin-block: 3rem; }
   .sidebar { font-size: 1rem; }
   .author__content .author__name { font-size: 1.65rem; }
-  .intro { grid-template-columns: 1fr 36%; align-items: center; }
+  .intro { grid-template-columns: 1fr 36%; gap: 1rem; }
   .masthead__inner-wrap, #site-nav { gap: 1.25em; }
 }
 
@@ -278,7 +278,6 @@ dd { margin: 0; color: var(--global-text-color-light); }
   .author__urls .icon { margin-right: .28em; }
   h1 { font-size: 2rem; }
   h2 { font-size: 1.45rem; }
-  .intro { margin-bottom: 1.8rem; }
   .section-heading a { white-space: nowrap; font-size: .95rem; }
   .page__footer { flex-wrap: wrap; gap: .4em; }
 }
