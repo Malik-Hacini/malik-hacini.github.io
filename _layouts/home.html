@@ -8,26 +8,9 @@ layout: default
       {{ content }}
     </div>
     <figure class="manifold">
-      <picture>
-        <source media="(max-width: 760px) and (scripting: enabled)"
-                srcset="data:image/svg+xml,%3Csvg%20xmlns='http://www.w3.org/2000/svg'%20viewBox='0%200%20204%20176'/%3E">
-        <img src="{{ '/images/neural-manifold.svg' | relative_url }}" width="1020" height="880"
-             loading="lazy" decoding="async" fetchpriority="low"
-             alt="A dense cloud of simulated neural states traces a folded ring with a tall left lobe and a smaller right lobe.">
-      </picture>
-      <script>
-        const placeholder = document.querySelector('.manifold source');
-        if (matchMedia(placeholder.media).matches && 'IntersectionObserver' in window) {
-          const observer = new IntersectionObserver(([entry]) => {
-            if (!entry.isIntersecting) return;
-            observer.disconnect();
-            placeholder.remove();
-          }, { rootMargin: '64px' });
-          observer.observe(placeholder.nextElementSibling);
-        } else {
-          placeholder.remove();
-        }
-      </script>
+      <img src="{{ '/images/neural-manifold.svg' | relative_url }}" width="1020" height="880"
+           loading="lazy" decoding="async" fetchpriority="low"
+           alt="A dense cloud of simulated neural states traces a folded ring with a tall left lobe and a smaller right lobe.">
       <figcaption>
         Adapted for illustrative purposes from
         <a href="https://www.biorxiv.org/content/10.1101/2024.02.28.582565v1.full-text"
