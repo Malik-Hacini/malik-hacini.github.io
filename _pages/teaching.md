@@ -40,26 +40,23 @@ I gave oral examinations in mathematics to first- and second-year students in th
 
 I create undergraduate mathematics materials that use visual explanations to build intuition.
 
-## Recommendations for learning mathematics and physics
+## Learning Resources recommandations
 
 ### YouTube channels
 
-- [3Blue1Brown](https://www.youtube.com/@3blue1brown) · Start with *Essence of Linear Algebra* and watch what a matrix does to the plane.
-- [Mathemaniac](https://www.youtube.com/@mathemaniac) · Unusual ways into familiar problems in mathematics and physics.
-- [Morphocular](https://www.youtube.com/@morphocular) · Geometric puzzles, including how to design a wheel that rolls smoothly on a bumpy road.
-
-These channels and the books below have been a major inspiration for my own channel, [Isomaths]({{ site.author.youtube }}). In [this video on mathematical intuition](https://www.youtube.com/watch?v=06ODDagm9RI), I work through an analysis problem and show how to find a starting point for the proof.
+- [3Blue1Brown](https://www.youtube.com/@3blue1brown)
+- [Mathemaniac](https://www.youtube.com/@mathemaniac)
+- [Morphocular](https://www.youtube.com/@morphocular)
+- [Isomaths]({{ site.author.youtube }})
 
 ### Mathematics and physics
 
-- Tristan Needham, [*Visual Complex Analysis*](https://academic.oup.com/book/45765). A geometric way to understand complex differentiation by watching what happens to tiny figures in the plane.
-- Tristan Needham, [*Visual Differential Geometry and Forms*](https://www.vdgf.space/). A good place to start if you want to see how to measure curvature from within a surface.
-- Roger Penrose, [*The Road to Reality*](https://www.penguin.co.uk/books/357292/the-road-to-reality-by-roger-penrose/9781446418208). Penrose’s hand-drawn diagrams are particularly helpful for picturing the geometry of spacetime.
-- Richard Feynman, Robert Leighton and Matthew Sands, [*The Feynman Lectures on Physics*](https://www.feynmanlectures.caltech.edu/). All three volumes are free to read online.
+- Tristan Needham, [*Visual Complex Analysis*](https://academic.oup.com/book/45765)
+- Tristan Needham, [*Visual Differential Geometry and Forms*](https://www.vdgf.space/)
+- Roger Penrose, [*The Road to Reality*](https://www.penguin.co.uk/books/357292/the-road-to-reality-by-roger-penrose/9781446418208)
+- Richard Feynman, Robert Leighton and Matthew Sands, [*The Feynman Lectures on Physics*](https://www.feynmanlectures.caltech.edu/)
 
 ### Philosophy of mathematics
 
-For me, learning mathematics also means asking how we come up with a proof in the first place. What did we see in a drawing, or guess from a few examples, before we knew how to justify it? These two books by Henri Poincaré complement the way I think about learning and teaching mathematics.
-
-- [*La Science et l’Hypothèse*](https://fr.wikisource.org/wiki/La_Science_et_l%E2%80%99Hypoth%C3%A8se) asks which assumptions we make when we use geometry to describe the physical world.
-- [*La Valeur de la science*](https://fr.wikisource.org/wiki/La_Valeur_de_la_Science) opens with a chapter on the different roles intuition and logic play in mathematics.
+- Henri Poincaré, [*La Science et l’Hypothèse*](https://fr.wikisource.org/wiki/La_Science_et_l%E2%80%99Hypoth%C3%A8se)
+- Henri Poincaré, [*La Valeur de la science*](https://fr.wikisource.org/wiki/La_Valeur_de_la_Science)

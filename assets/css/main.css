@@ -163,7 +163,7 @@ li::marker { color: var(--global-link-color); }
 dt { margin-top: 1em; }
 dd { margin: 0; color: var(--global-text-color-light); }
 .intro { display: flow-root; margin-bottom: 2.4rem; }
-.manifold { float: right; width: 43%; max-width: 340px; margin: 0 0 1em 1.2em; }
+.manifold { float: right; width: 40%; max-width: 310px; margin: 0 0 .25em 1.2em; }
 .intro h2 { font-size: 1.36rem; margin-top: 1.55em; }
 .intro ul { margin-block: .5em; }
 .intro li { padding-left: .2em; margin: .2em 0; }
