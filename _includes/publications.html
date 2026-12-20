@@ -7,10 +7,9 @@
     <p>{{ paper.authors | replace: site.author.name, author }}</p>
     <p class="venue">{{ paper.venue }} · {{ paper.year }}</p>
     {% unless include.limit %}{{ paper.content | markdownify }}{% endunless %}
-    {% if paper.paperurl or paper.arxiv or paper.code %}
+    {% if paper.paperurl or paper.code %}
       <div class="paper-links">
         {% if paper.paperurl %}<a href="{{ paper.paperurl }}">{% include icon.html name="paper" %}Paper</a>{% endif %}
-        {% if paper.arxiv %}<a href="{{ paper.arxiv }}">arXiv</a>{% endif %}
         {% if paper.code %}<a href="{{ paper.code }}">{% include icon.html name="code" %}Code</a>{% endif %}
       </div>
     {% endif %}

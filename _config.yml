@@ -14,6 +14,7 @@ author:
   orcid: https://orcid.org/0009-0003-2488-2503
   github: Malik-Hacini
   linkedin: malik-hacini-68412b29b
+  youtube: https://www.youtube.com/@Isomaths
 
 include: [_pages]
 exclude: [README.md, LICENSE, Gemfile, Gemfile.lock, vendor]

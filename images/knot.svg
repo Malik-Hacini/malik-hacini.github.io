@@ -1,5 +1,0 @@
-<svg viewBox="0 0 44 44" xmlns="http://www.w3.org/2000/svg" fill="none" stroke="#225ca1" stroke-width="2.7">
-  <path id="loop" d="M11 24C14 14 15 3 22 3c8 0 10 15 12 23C36 35 27 34 21 32"/>
-  <use href="#loop" transform="rotate(120 22 24)"/>
-  <use href="#loop" transform="rotate(240 22 24)"/>
-</svg>
