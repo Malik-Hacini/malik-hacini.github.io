@@ -2,13 +2,12 @@
 
 https://www.biorxiv.org/content/10.1101/2024.02.28.582565v1.full-text
 CC BY 4.0. The sample positions are synthetic and the palette is customized.
-Requires NumPy and Pillow 11.2+.
+Requires NumPy.
 """
 
 from pathlib import Path
 
 import numpy as np
-from PIL import Image, ImageDraw
 
 # Hand-traced centerline of the reference. Depth sets the crossing order.
 # Each row contains x, y, depth and local scatter in image coordinates.
@@ -53,21 +52,25 @@ def render(count=23_000):
         for channel in palette.T
     ])
     colors += rng.normal(0, 8, (count, 1)) + depth[:, None] * 5
-    colors = np.clip(colors, 0, 255).astype(int)
+    colors = np.clip(colors, 0, 255).astype(np.uint8)
 
-    scale = 8
-    image = Image.new("RGBA", (204 * scale, 176 * scale))
-    draw = ImageDraw.Draw(image)
     radii = 0.87 * rng.uniform(0.65, 1.32, count)
+    # Use hundredths of a unit to keep SVG coordinates compact.
+    xy = np.rint(points[:, :2] * 100).astype(int)
+    sizes = np.rint(radii * 100).astype(int)
+    yield '<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 20400 17600">'
+    yield '<title>Neural manifold adapted from Pezon et al. (2024)</title>'
+    # Apply opacity once so overlapping dots retain the original translucency.
+    yield '<g opacity=".84">'
     for i in np.argsort(depth):
-        ink = (*colors[i], int(215 + 18 * depth[i]))
-        draw.circle(tuple(points[i, :2] * scale), radii[i] * scale, fill=ink)
-    return image.resize((1020, 880), Image.Resampling.LANCZOS)
+        x, y = xy[i]
+        color = colors[i].tobytes().hex()
+        yield f'<circle cx="{x}" cy="{y}" r="{sizes[i]}" fill="#{color}"/>'
+    yield '</g></svg>'
 
 
 if __name__ == "__main__":
-    # Publish only complete PNGs while Jekyll is watching the directory.
-    output = Path(__file__).resolve().parents[1] / "images" / "neural-manifold.png"
-    temporary = output.with_name(".manifold.png")
-    render().save(temporary)
+    output = Path(__file__).resolve().parents[1] / "images" / "neural-manifold.svg"
+    temporary = output.with_name(".manifold.svg")
+    temporary.write_text("\n".join(render()) + "\n", encoding="utf-8")
     temporary.replace(output)
