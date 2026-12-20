@@ -1,0 +1,29 @@
+title: Malik Hacini
+description: Mathematics, research publications and teaching materials by Malik Hacini.
+url: https://malik-hacini.github.io
+baseurl: ""
+locale: en
+
+author:
+  name: Malik Hacini
+  avatar: malik-hacini.jpg
+  bio: Student researcher in mathematics
+  employer: Sorbonne Université
+  location: Paris, France
+  email: mhacini.pro@gmail.com
+  orcid: https://orcid.org/0009-0003-2488-2503
+  github: Malik-Hacini
+  linkedin: malik-hacini-68412b29b
+
+include: [_pages]
+exclude: [README.md, LICENSE, Gemfile, Gemfile.lock, vendor]
+collections:
+  publications:
+    output: false
+
+defaults:
+  - scope:
+      path: "_pages"
+    values:
+      layout: archive
+      author_profile: true

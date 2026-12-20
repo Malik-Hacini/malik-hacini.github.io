@@ -1,0 +1,42 @@
+# Malik Hacini
+
+Personal academic site built with Jekyll 4.4. The layouts, author sidebar,
+navigation, publication collection and Pages workflow are adapted from
+[Academic Pages](https://github.com/academicpages/academicpages.github.io/tree/c433dbd4f9f8295b9c010e33d764699220abf83b).
+The theme is kept locally with a custom stylesheet and no build-time JavaScript.
+
+## Preview
+
+With Ruby 3.4 and Bundler installed, run the following from the repository root.
+
+```sh
+bundle install
+bundle exec jekyll serve
+```
+
+Open [localhost:4000](http://localhost:4000/). Jekyll watches Markdown and
+template changes. Restart it after editing `_config.yml`.
+
+## Edit
+
+- Write the introduction in `_pages/about.md`.
+- Edit `_pages/teaching.md` and `_pages/cv.md` directly.
+- Replace `files/malik-hacini-cv.pdf` separately when the PDF changes.
+- Add a Markdown file per paper in `_publications/`. Copy an existing record.
+  The two most recent entries appear on the homepage. The full list also
+  includes each paper’s Markdown summary.
+- Update profile links in `_config.yml` and the menu in `_data/navigation.yml`.
+
+## Publish
+
+The Pages workflow runs manually. When ready, choose **GitHub Actions** in
+**Settings → Pages**, then run **Publish to GitHub Pages** from **Actions**
+on `main`. The user site URL is `https://malik-hacini.github.io/`.
+
+## Credits
+
+The Academic Pages license is in [LICENSE](LICENSE). Source Sans 3 and
+Source Serif 4 ship with their SIL Open Font Licenses in `assets/fonts/`.
+The GitHub, LinkedIn and ORCID glyphs in `images/icons.svg` come from
+[Font Awesome Free](https://fontawesome.com/), converted to SVG under
+[CC BY 4.0](https://creativecommons.org/licenses/by/4.0/).

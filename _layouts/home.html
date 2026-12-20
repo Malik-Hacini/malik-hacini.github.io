@@ -1,0 +1,17 @@
+---
+layout: default
+---
+<div class="archive">
+  <section class="intro">
+    <img src="{{ '/images/trefoil.png' | relative_url }}" alt="" class="trefoil">
+    <h1 class="page__title">{{ page.title }}</h1>
+    {{ content }}
+  </section>
+  <section>
+    <div class="section-heading">
+      <h2>Recent publications</h2>
+      <a href="{{ '/publications/' | relative_url }}">View all <span aria-hidden="true">→</span></a>
+    </div>
+    {% include publications.html limit=2 heading="h3" %}
+  </section>
+</div>

@@ -1,0 +1,18 @@
+{% assign papers = site.publications | sort: 'year' | reverse %}
+{% capture author %}<strong>{{ site.author.name }}</strong>{% endcapture %}
+{% assign heading = include.heading | default: 'h2' %}
+{% for paper in papers limit:include.limit %}
+  <article class="archive__item">
+    <{{ heading }} class="archive__item-title">{{ paper.title }}</{{ heading }}>
+    <p>{{ paper.authors | replace: site.author.name, author }}</p>
+    <p class="venue">{{ paper.venue }} · {{ paper.year }}</p>
+    {% unless include.limit %}{{ paper.content | markdownify }}{% endunless %}
+    {% if paper.paperurl or paper.arxiv or paper.code %}
+      <div class="paper-links">
+        {% if paper.paperurl %}<a href="{{ paper.paperurl }}">{% include icon.html name="paper" %}Paper</a>{% endif %}
+        {% if paper.arxiv %}<a href="{{ paper.arxiv }}">arXiv</a>{% endif %}
+        {% if paper.code %}<a href="{{ paper.code }}">{% include icon.html name="code" %}Code</a>{% endif %}
+      </div>
+    {% endif %}
+  </article>
+{% endfor %}
