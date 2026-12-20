@@ -1,7 +1,14 @@
 {% assign author = site.author %}
 <div>
   <div class="author__avatar">
-    <img src="{{ author.avatar | prepend: '/images/' | relative_url }}" alt="{{ author.name }}" fetchpriority="high" width="800" height="800">
+    {% assign portrait = author.avatar | prepend: '/images/' | relative_url %}
+    {% assign stem = portrait | remove: '.jpg' %}
+    <picture>
+      <source type="image/webp" sizes="(max-width: 760px) min(22vw, 120px), 190px"
+              srcset="{{ stem }}-288.webp 288w, {{ stem }}-576.webp 576w">
+      <img src="{{ portrait }}" alt="{{ author.name }}" width="800" height="800"
+           {% if page.layout == 'home' %}fetchpriority="high"{% else %}loading="lazy"{% endif %}>
+    </picture>
   </div>
   <div class="author__content">
     {% if page.url == '/' %}

@@ -5,7 +5,11 @@
     <meta name="viewport" content="width=device-width, initial-scale=1">
     {% include seo.html %}
     <link rel="icon" type="image/png" sizes="96x96" href="{{ '/favicon.png' | relative_url }}">
+    <link rel="preload" href="{{ '/assets/fonts/source-sans-3.woff2' | relative_url }}" as="font" type="font/woff2" crossorigin>
     <link rel="stylesheet" href="{{ '/assets/css/main.css' | relative_url }}?v={{ site.time | date: '%s' }}">
+    <script type="speculationrules">
+      { "prefetch": [{ "where": { "selector_matches": "#site-nav a:not([aria-current])" }, "eagerness": "moderate" }] }
+    </script>
     <script>
       document.documentElement.dataset.theme = localStorage.getItem('theme') || 'light';
     </script>
@@ -13,10 +17,11 @@
   <body>
     {% include masthead.html %}
     <main id="main">
+      {% unless page.layout == 'home' %}{{ content }}{% endunless %}
       {% if page.author_profile %}
         <aside class="sidebar">{% include author-profile.html %}</aside>
       {% endif %}
-      {{ content }}
+      {% if page.layout == 'home' %}{{ content }}{% endif %}
     </main>
     <footer class="page__footer">
       <span>© {{ site.time | date: '%Y' }} {{ site.title }}</span>

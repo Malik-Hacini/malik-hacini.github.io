@@ -126,7 +126,7 @@ li::marker { color: var(--global-link-color); }
   margin-block: 4rem 5rem;
 }
 
-.sidebar { font-size: 1.075rem; color: var(--global-text-color-light); }
+.sidebar { grid-area: 1 / 1; font-size: 1.075rem; color: var(--global-text-color-light); }
 .author__avatar img { display: block; width: min(190px, 90%); height: auto; border-radius: 50%; }
 .author__content p, .author__affiliation p { margin: .25em 0; }
 .author__content .author__name { font-size: 1.95rem; margin: .65em 0 .25em; color: var(--global-text-color); }
@@ -254,8 +254,8 @@ dd { margin: 0; color: var(--global-text-color-light); }
 @media (max-width: 760px) {
   .masthead__inner-wrap { flex-wrap: wrap; gap: 0; padding-top: .6em; }
   #site-nav { order: 1; width: 100%; justify-content: space-between; gap: .4em; font-size: 1rem; }
-  #main { display: block; margin-block: 2rem 3rem; }
-  .sidebar { margin-bottom: 2rem; }
+  #main { grid-template-columns: minmax(0, 1fr); gap: 2rem; margin-block: 2rem 3rem; }
+  .sidebar { grid-area: auto; }
   .sidebar > div { display: grid; grid-template-columns: 25% 1fr; gap: 1em; align-items: center; }
   .author__avatar img { width: 100%; max-width: 120px; }
   .author__content p, .author__affiliation p { margin: 0; }
