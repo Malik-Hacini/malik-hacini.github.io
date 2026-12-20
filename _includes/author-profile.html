@@ -20,6 +20,7 @@
       <a href="mailto:{{ author.email }}">{% include icon.html name="email" %}Email</a>
       <span itemprop="email">{{ author.email }}</span>
     </li>
+    <li><a href="{{ author.scholar | escape }}">{% include icon.html name="scholar" %}Google Scholar</a></li>
     <li><a href="{{ author.orcid }}">{% include icon.html name="orcid" %}ORCID</a></li>
     <li><a href="https://github.com/{{ author.github }}">{% include icon.html name="github" %}GitHub</a></li>
     <li><a href="https://www.linkedin.com/in/{{ author.linkedin }}/">{% include icon.html name="linkedin" %}LinkedIn</a></li>

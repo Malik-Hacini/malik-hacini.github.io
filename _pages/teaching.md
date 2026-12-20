@@ -36,14 +36,14 @@ I gave oral examinations in mathematics to first- and second-year students in th
 
 ## Learning Resources
 
-### YouTube channels
+### Videos
 
 - [3Blue1Brown](https://www.youtube.com/@3blue1brown)
 - [Mathemaniac](https://www.youtube.com/@mathemaniac)
 - [Morphocular](https://www.youtube.com/@morphocular)
-- [Isomaths]({{ site.author.youtube }}) is my own channel, heavily inspired by the three above. I start with a visual intuition, then work through the equations to show how each symbol connects to the picture.
+- [Isomaths]({{ site.author.youtube }}) is my own channel, heavily inspired by all the beautiful resources on this page. I focus on the transition from deep visual intuition to rigorous and insightful symbolic proofs.
 
-### Mathematics and physics
+### Mathematics and Physics
 
 - 2021 · Tristan Needham, [*Visual Differential Geometry and Forms*](https://www.vdgf.space/)
 - 2004 · Roger Penrose, [*The Road to Reality*](https://www.penguin.co.uk/books/357292/the-road-to-reality-by-roger-penrose/9781446418208)

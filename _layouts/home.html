@@ -4,7 +4,7 @@ layout: default
 <div class="archive">
   <section class="intro">
     <div>
-      <h1 class="page__title">{{ page.title }}</h1>
+      {% if page.title %}<h1 class="page__title">{{ page.title }}</h1>{% endif %}
       {{ content }}
     </div>
     <figure class="manifold">
