@@ -34,12 +34,6 @@ I prepared and conducted oral examinations (*colles*) for second-year ECG studen
 
 I gave oral examinations in mathematics to first- and second-year students in the ECT preparatory programme.
 
-### Isomaths
-
-**Educational content creator** · Toulouse, 2024–present
-
-I create undergraduate mathematics materials that use visual explanations to build intuition.
-
 ## Learning Resources
 
 ### YouTube channels
@@ -51,16 +45,16 @@ I create undergraduate mathematics materials that use visual explanations to bui
 
 ### Mathematics and physics
 
-- Tristan Needham, [*Visual Complex Analysis*](https://academic.oup.com/book/45765)
-- Tristan Needham, [*Visual Differential Geometry and Forms*](https://www.vdgf.space/)
-- Roger Penrose, [*The Road to Reality*](https://www.penguin.co.uk/books/357292/the-road-to-reality-by-roger-penrose/9781446418208)
-- Richard Feynman, Robert Leighton and Matthew Sands, [*The Feynman Lectures on Physics*](https://www.feynmanlectures.caltech.edu/)
+- 2021 · Tristan Needham, [*Visual Differential Geometry and Forms*](https://www.vdgf.space/)
+- 2004 · Roger Penrose, [*The Road to Reality*](https://www.penguin.co.uk/books/357292/the-road-to-reality-by-roger-penrose/9781446418208)
+- 1997 · Tristan Needham, [*Visual Complex Analysis*](https://academic.oup.com/book/45765)
+- 1963–1965 · Richard Feynman, Robert Leighton and Matthew Sands, [*The Feynman Lectures on Physics*](https://www.feynmanlectures.caltech.edu/)
 
 ### Philosophy of mathematics
 
-- David Bessis, [*Mathematica. Une aventure au cœur de nous-mêmes*](https://www.seuil.com/ouvrage/mathematica-david-bessis/9782021493979)
-- Pierre-Simon Laplace, [*Essai philosophique sur les probabilités*](https://fr.wikisource.org/wiki/Essai_philosophique_sur_les_probabilit%C3%A9s)
-- Henri Poincaré, [*La Science et l’Hypothèse*](https://fr.wikisource.org/wiki/La_Science_et_l%E2%80%99Hypoth%C3%A8se)
-- Henri Poincaré, [*La Valeur de la science*](https://fr.wikisource.org/wiki/La_Valeur_de_la_Science)
-- Alexandre Grothendieck, [*Récoltes et Semailles*](https://webusers.imj-prg.fr/~leila.schneps/grothendieckcircle/RetSbis.pdf)
-- Alexandre Grothendieck, *La Clef des Songes* · Chapters [I–III](https://webusers.imj-prg.fr/~leila.schneps/grothendieckcircle/ClefI-II-III.pdf), [IV–V](https://webusers.imj-prg.fr/~leila.schneps/grothendieckcircle/ClefIV-V.pdf) and [VI](https://webusers.imj-prg.fr/~leila.schneps/grothendieckcircle/ClefVI.pdf)
+- 2022 · David Bessis, [*Mathematica. Une aventure au cœur de nous-mêmes*](https://www.seuil.com/ouvrage/mathematica-david-bessis/9782021493979)
+- 1987 · Alexandre Grothendieck, *La Clef des Songes* · Chapters [I–III](https://webusers.imj-prg.fr/~leila.schneps/grothendieckcircle/ClefI-II-III.pdf), [IV–V](https://webusers.imj-prg.fr/~leila.schneps/grothendieckcircle/ClefIV-V.pdf) and [VI](https://webusers.imj-prg.fr/~leila.schneps/grothendieckcircle/ClefVI.pdf)
+- 1983–1986 · Alexandre Grothendieck, [*Récoltes et Semailles*](https://webusers.imj-prg.fr/~leila.schneps/grothendieckcircle/RetSbis.pdf)
+- 1905 · Henri Poincaré, [*La Valeur de la science*](https://fr.wikisource.org/wiki/La_Valeur_de_la_Science)
+- 1902 · Henri Poincaré, [*La Science et l’Hypothèse*](https://fr.wikisource.org/wiki/La_Science_et_l%E2%80%99Hypoth%C3%A8se)
+- 1814 · Pierre-Simon Laplace, [*Essai philosophique sur les probabilités*](https://fr.wikisource.org/wiki/Essai_philosophique_sur_les_probabilit%C3%A9s)
