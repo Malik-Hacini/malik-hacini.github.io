@@ -2,6 +2,7 @@
 title: Cubic Splines for Metamorphic Image Regression
 authors: Malik Hacini, Anton François, Joan Glaunès, Benjamin Charlier
 year: 2026
+selected: true
 venue: Under review
 ---
 

@@ -1,0 +1,3 @@
+<time datetime="2026-12-20">20 December 2026</time>
+
+I’m looking for someone to work with in **summer 2027** on the geometry of neural representations. I’d like to explore how neural networks organize information, drawing on [N. Alex Cayco-Gajic and Arthur Pellegrino’s NeurIPS 2026 Best Paper](https://arxiv.org/abs/2603.28764) and [*Navigating the Latent Space Dynamics of Neural Models*](https://proceedings.iclr.cc/paper_files/paper/2026/hash/2a5a41a536d3ada8fbf61a9d6fbf18d2-Abstract-Conference.html) by Marco Fumero and colleagues. If you’d like to work together, [email me at {{ site.author.email }}](mailto:{{ site.author.email }}).

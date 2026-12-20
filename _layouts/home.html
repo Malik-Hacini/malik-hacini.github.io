@@ -18,11 +18,16 @@ layout: default
       </figcaption>
     </figure>
   </section>
+  <section class="news">
+    <h2 id="news">News</h2>
+    {% capture news %}{% include news.md %}{% endcapture %}
+    {{ news | markdownify }}
+  </section>
   <section>
     <div class="section-heading">
-      <h2>Recent publications</h2>
+      <h2>Selected publications</h2>
       <a href="{{ '/publications/' | relative_url }}">View all <span aria-hidden="true">→</span></a>
     </div>
-    {% include publications.html limit=2 heading="h3" %}
+    {% include publications.html selected=true heading="h3" %}
   </section>
 </div>

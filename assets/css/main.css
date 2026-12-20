@@ -180,6 +180,14 @@ dd { margin: 0; color: var(--global-text-color-light); }
 .intro h2 { font-size: 1.36rem; margin-top: 1.55em; }
 .intro ul { margin-block: .5em; }
 .intro li { padding-left: .2em; margin: .2em 0; }
+.news { margin-bottom: 2.4rem; }
+.news h2 {
+  margin: 0 0 .6em;
+  padding-bottom: .5em;
+  border-bottom: 1px solid var(--global-border-color);
+}
+.news time { color: var(--global-text-color-light); font-size: 1rem; }
+.news p:has(time) { margin-bottom: .3em; }
 .section-heading { display: flex; align-items: baseline; justify-content: space-between; gap: .5em; }
 .section-heading h2 { margin: 0; }
 .section-heading a, .paper-links a, .download a {

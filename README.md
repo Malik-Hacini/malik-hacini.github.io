@@ -19,11 +19,12 @@ template changes. Restart it after editing `_config.yml`.
 
 ## Edit
 
+- Add dated announcements in `_includes/news.md`.
 - Write the introduction in `_pages/about.md`.
 - Edit `_pages/teaching.md` and `_pages/cv.md` directly.
 - Replace `files/malik-hacini-cv.pdf` separately when the PDF changes.
 - Add a Markdown file per paper in `_publications/`. Copy an existing record.
-  The two most recent entries appear on the homepage. The full list also
+  Set `selected: true` to feature it on the homepage. The full list also
   includes each paper’s Markdown summary.
 - Update profile links in `_config.yml` and the menu in `_data/navigation.yml`.
 - Regenerate the neural manifold illustration with `python _scripts/manifold.py` (NumPy and Pillow). The site build uses the committed PNG.
