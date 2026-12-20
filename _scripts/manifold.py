@@ -1,66 +1,83 @@
-"""Render a synthetic neural manifold. Requires NumPy and Pillow 11.2 or newer."""
+"""Draw two linked synthetic neural manifolds with NumPy and Pillow 11.2+."""
 
 from pathlib import Path
 
 import numpy as np
 from PIL import Image, ImageDraw
 
-# Control points around the loop: screen x, screen y, depth, local spread.
-STATES = np.array([
-    [34, 89, 0, 7], [58, 74, -20, 6], [84, 48, -32, 6],
-    [104, 37, -40, 6], [126, 54, -44, 5], [137, 95, -44, 4],
-    [141, 153, -30, 5], [153, 187, -15, 6], [183, 179, 0, 7],
-    [206, 154, 15, 6], [205, 128, 24, 6], [163, 106, 36, 5],
-    [133, 87, 43, 5], [117, 124, 45, 5], [103, 176, 42, 6],
-    [78, 201, 34, 7], [52, 185, 26, 7], [40, 137, 15, 6],
-])
+SAMPLES = 460
+TRAILS = 32
 COLORS = [
-    "f16b4f", "e89c29", "b4a32b", "83b63f", "39ae56", "0eb482",
-    "0ba8aa", "1483cb", "3f50b2", "8344aa", "d84e9a", "ef5482",
+    "e5367a", "ed6751", "e9c748", "91c953", "4cbc86", "24b8a8",
+    "21a5c4", "3170bb", "283691", "3c3698", "862f91", "ce287a",
 ]
 
 
-def curve(t):
-    """Evaluate the closed Catmull–Rom spline at each sample."""
-    i = t.astype(int)
-    u = (t - i)[:, None]
-    a, b, c, d = (STATES[(i + j) % len(STATES)] for j in (-1, 0, 1, 2))
-    return b + 0.5 * (
-        u * (c - a)
-        + u**2 * (2*a - 5*b + 4*c - d)
-        + u**3 * (3*(b - c) + d - a)
-    )
+def loop(t, side):
+    """Trace opposite strands of a Hopf link, then tilt it towards the viewer."""
+    angle = t - 0.32
+    radius = 78 + side * 29 * np.cos(angle) + 4 * np.cos(3*t - 0.6)
+    x = radius * np.cos(t)
+    y = 0.9 * radius * np.sin(t) + 4 * np.sin(2*t - 0.5)
+    z = side * 29 * np.sin(angle) + 8 * np.cos(2*t + 0.45)
+
+    tilt, turn = 0.56, 0.43
+    y, z = y*np.cos(tilt) - z*np.sin(tilt), z*np.cos(tilt) + y*np.sin(tilt)
+    return np.column_stack((x*np.cos(turn) - y*np.sin(turn),
+                            x*np.sin(turn) + y*np.cos(turn), z))
 
 
-def render(count=10800):
-    rng = np.random.default_rng(42)
-    t = rng.uniform(0, len(STATES), count)
-    path = curve(t)
-    # A wider distribution for a few samples softens the edges of the cloud.
-    spread = path[:, 3] * 1.1 * rng.choice([1, 1.77], count, p=[0.9, 0.1])
-    points = path[:, :3] + rng.normal(size=(count, 3)) * spread[:, None]
-    points[:, 0] *= 1.1
-    depth = points[:, 2] / 50
-
+def trajectories(rng):
+    t = np.linspace(0, 2*np.pi, SAMPLES, endpoint=False)
     palette = np.array([list(bytes.fromhex(c)) for c in COLORS])
-    phase = t * len(COLORS) / len(STATES)
-    rgb = np.column_stack([
-        np.interp(phase, np.arange(len(COLORS)), channel, period=len(COLORS))
-        for channel in palette.T
-    ])
-    rgb += 8 * rng.normal(size=(count, 1)) + 3 * depth[:, None]
-    rgb = np.clip(rgb, 0, 255).astype(int)
-    radii = 1.13 * rng.uniform(0.65, 1.25, count) * (1 + 0.12 * depth)
+    modes = np.arange(1, 28)
+    for side in (-1, 1):
+        center = loop(t, side)
+        for _ in range(TRAILS):
+            # Periodic noise keeps each trajectory continuous across the seam.
+            waves = np.sin(t[:, None] * modes + rng.uniform(0, 2*np.pi, len(modes)))
+            drift = waves @ (rng.normal(size=(len(modes), 3)) / modes[:, None]**0.9)
+            amplitude = rng.uniform(2.3, 6.9)
+            points = center + amplitude * drift + rng.normal(0, 0.92, center.shape)
+            phase = (t + 0.29 + side * 0.775 + rng.normal(0, 0.045)) / (2*np.pi)
+            colors = np.column_stack([
+                np.interp(phase * len(COLORS), np.arange(len(COLORS)), channel, period=len(COLORS))
+                for channel in palette.T
+            ])
+            yield points, colors
 
-    # Draw back to front so the two branches cross at different depths.
-    scale = 8
-    image = Image.new("RGBA", (264 * scale, 232 * scale))
+
+def render():
+    rng = np.random.default_rng(42)
+    xyz, colors = map(np.vstack, zip(*trajectories(rng)))
+    depth = xyz[:, 2] / 75
+    colors += rng.normal(0, 7, (len(xyz), 1)) + depth[:, None] * 8
+    colors = np.clip(colors, 0, 255).astype(int)
+
+    # Fit the projection to the canvas, then join samples within each trail.
+    size = np.array([272, 236])
+    xy = xyz[:, :2]
+    extent = np.ptp(xy, axis=0)
+    xy = (xy - xy.min(axis=0) - extent/2) * min((size - 6) / extent) + size/2
+    xy *= 8
+    previous = np.roll(xy.reshape(-1, SAMPLES, 2), 1, axis=1).reshape(-1, 2)
+
+    image = Image.new("RGBA", tuple(size * 8))
     draw = ImageDraw.Draw(image)
+    dots = rng.random(len(xy)) < 0.4
+    radii = rng.uniform(0.65, 1.37, len(xy))
+    # Depth sorting alternates which strand is visible at each crossing.
     for i in np.argsort(depth):
-        color = (*rgb[i], int(194 + 26 * depth[i]))
-        draw.circle(tuple(points[i, :2] * scale), radii[i] * scale, fill=color)
-    return image.resize((1056, 928), Image.Resampling.LANCZOS)
+        ink = (*colors[i], int(194 + 37 * depth[i]))
+        draw.line([tuple(previous[i]), tuple(xy[i])], fill=ink, width=7)
+        if dots[i]:
+            draw.circle(tuple(xy[i]), radii[i] * 8, fill=(*colors[i], 210))
+    return image.resize(tuple(size * 4), Image.Resampling.LANCZOS)
 
 
 if __name__ == "__main__":
-    render().save(Path(__file__).resolve().parents[1] / "images" / "neural-manifold.png")
+    # Publish only complete PNGs while Jekyll is watching the directory.
+    output = Path(__file__).resolve().parents[1] / "images" / "neural-manifold.png"
+    temporary = output.with_name(".manifold.png")
+    render().save(temporary)
+    temporary.replace(output)

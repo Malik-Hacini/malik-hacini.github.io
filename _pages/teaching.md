@@ -62,3 +62,5 @@ I create undergraduate mathematics materials that use visual explanations to bui
 - Pierre-Simon Laplace, [*Essai philosophique sur les probabilités*](https://fr.wikisource.org/wiki/Essai_philosophique_sur_les_probabilit%C3%A9s)
 - Henri Poincaré, [*La Science et l’Hypothèse*](https://fr.wikisource.org/wiki/La_Science_et_l%E2%80%99Hypoth%C3%A8se)
 - Henri Poincaré, [*La Valeur de la science*](https://fr.wikisource.org/wiki/La_Valeur_de_la_Science)
+- Alexandre Grothendieck, [*Récoltes et Semailles*](https://webusers.imj-prg.fr/~leila.schneps/grothendieckcircle/RetSbis.pdf)
+- Alexandre Grothendieck, *La Clef des Songes* · Chapters [I–III](https://webusers.imj-prg.fr/~leila.schneps/grothendieckcircle/ClefI-II-III.pdf), [IV–V](https://webusers.imj-prg.fr/~leila.schneps/grothendieckcircle/ClefIV-V.pdf) and [VI](https://webusers.imj-prg.fr/~leila.schneps/grothendieckcircle/ClefVI.pdf)
