@@ -1,6 +1,7 @@
 # Include searchable tags for every new resource, including aliases and topic keywords.
 Mathematics:
   - title: 3Blue1Brown
+    starred: true
     type: Channel
     tags: [YouTube, Grant Sanderson, 3b1b, visualization, linear algebra, calculus, neural networks, probability, animation]
     url: https://www.youtube.com/@3blue1brown
@@ -20,12 +21,14 @@ Mathematics:
       Isomaths is my own channel, heavily inspired by all the beautiful resources on this page.
       I focus on the transition from deep visual intuition to rigorous and insightful symbolic proofs.
   - title: Visual Differential Geometry and Forms
+    starred: true
     author: Tristan Needham
     year: 2021
     type: Book
     tags: [VDGF, curvature, manifolds, differential forms, geodesics, Gauss-Bonnet, géométrie différentielle]
     url: https://www.vdgf.space/
   - title: Visual Complex Analysis
+    starred: true
     author: Tristan Needham
     year: 1997
     type: Book
@@ -39,6 +42,7 @@ Physics:
     tags: ["physique théorique", "theoretical physics", "mathématiques", "mathematics", "vulgarisation scientifique", "science communication", "CEA Saclay", "antoine bourget"]
     url: "https://www.youtube.com/@antoinebrgt"
   - title: La nature profonde de l'entropie 🌶️
+    starred: true
     author: Science4All
     year: 2024
     type: Video
@@ -52,6 +56,7 @@ Physics:
     tags: [mathematical physics, cosmology, relativity, quantum mechanics, spacetime, theoretical physics]
     url: https://www.penguin.co.uk/books/357292/the-road-to-reality-by-roger-penrose/9781446418208
   - title: The Feynman Lectures on Physics
+    starred: true
     author: Richard Feynman, Robert Leighton and Matthew Sands
     year: 1963–1965
     type: Book
@@ -72,6 +77,7 @@ Philosophy of Mathematics:
     tags: [MathOverflow, contribution, understanding, clarity, mathematical community, research]
     url: https://mathoverflow.net/a/44213
   - title: On Proof and Progress in Mathematics
+    starred: true
     author: William Thurston
     year: 1994
     type: Essay
@@ -87,12 +93,14 @@ Philosophy of Mathematics:
       IV–V: https://webusers.imj-prg.fr/~leila.schneps/grothendieckcircle/ClefIV-V.pdf
       VI: https://webusers.imj-prg.fr/~leila.schneps/grothendieckcircle/ClefVI.pdf
   - title: Récoltes et Semailles
+    starred: true
     author: Alexandre Grothendieck
     year: 1983–1986
     type: Book
     tags: [memoir, autobiography, discovery, creativity, mathematical community, recherche, création]
     url: https://webusers.imj-prg.fr/~leila.schneps/grothendieckcircle/RetSbis.pdf
   - title: La Valeur de la science
+    starred: true
     author: Henri Poincaré
     year: 1905
     type: Book
@@ -105,6 +113,7 @@ Philosophy of Mathematics:
     tags: [philosophy of science, geometry, conventionalism, scientific method, hypotheses, géométrie]
     url: https://fr.wikisource.org/wiki/La_Science_et_l%E2%80%99Hypoth%C3%A8se
   - title: Essai philosophique sur les probabilités
+    starred: true
     author: Pierre-Simon Laplace
     year: 1814
     type: Essay

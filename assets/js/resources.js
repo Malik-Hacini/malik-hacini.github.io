@@ -10,6 +10,8 @@ random.onclick = () => {
 const empty = library.querySelector('[role="status"]');
 const normalize = text => text.toLowerCase().normalize('NFD').replace(/\p{M}/gu, '').replaceAll('œ', 'oe');
 
+const favoriteTerm = /^(?:stars?|starred|favs?|favou?rites?|favoris?|etoiles?|★|⭐)$/;
+
 const groups = [...library.querySelectorAll('section')].map(section => {
   const list = section.querySelector('ol');
   const topic = section.querySelector('h2').firstChild.textContent.trim();
@@ -17,7 +19,8 @@ const groups = [...library.querySelectorAll('section')].map(section => {
     const { type, tags, level, year } = row.dataset;
     const title = row.querySelector('a, strong').textContent;
     const text = normalize([topic, type, tags, level, row.textContent].join(' '));
-    return { row, topic, type, level, title, year: parseInt(year), text };
+    const starred = !!row.querySelector('.favorite');
+    return { row, topic, type, level, title, year: parseInt(year), text, starred };
   });
   return { section, list, items, count: section.querySelector('h2 span') };
 });
@@ -34,13 +37,15 @@ for (const [key, label] of Object.entries({topic: 'Collection', type: 'Format', 
 
 function update() {
   const terms = normalize(search.value).trim().split(/\s+/);
+  const favorites = filter.value === 'starred' || terms.some(term => favoriteTerm.test(term));
+  const words = terms.filter(term => !favoriteTerm.test(term));
   const key = filter.selectedOptions[0].parentElement.dataset.key;
   let total = 0;
   for (const { section, items, count } of groups) {
     let matches = 0;
     for (const item of items) {
-      const inFilter = !filter.value || item[key] === filter.value;
-      item.row.hidden = !inFilter || !terms.every(term => item.text.includes(term));
+      item.row.hidden = (favorites && !item.starred) || (key && item[key] !== filter.value)
+        || !words.every(term => item.text.includes(term));
       if (!item.row.hidden) matches++;
     }
     section.hidden = matches === 0;

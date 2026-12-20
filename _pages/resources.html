@@ -15,6 +15,7 @@ permalink: /resources/
     </div>
     <select aria-label="Filter resources">
       <option value="">All resources</option>
+      <option value="starred">★ Favorites</option>
     </select>
     <select aria-label="Order within collections">
       <option value="curated">Curated order</option>
@@ -53,7 +54,17 @@ permalink: /resources/
               {% endif %}
               {% if item.note %}<p>{{ item.note | escape }}</p>{% endif %}
             </div>
-            {% if item.year %}<span>{{ item.year }}</span>{% endif %}
+            {% if item.year or item.starred %}
+              <span>
+                {{ item.year }}
+                {% if item.starred %}
+                  <svg class="favorite" viewBox="0 0 24 24" role="img" aria-label="Favorite">
+                    <title>Favorite</title>
+                    <path d="M12 1.5 15.2 8l7.2 1-5.2 5.1 1.2 7.2-6.4-3.4-6.4 3.4 1.2-7.2L1.6 9l7.2-1Z"/>
+                  </svg>
+                {% endif %}
+              </span>
+            {% endif %}
           </li>
         {% endfor %}
       </ol>
