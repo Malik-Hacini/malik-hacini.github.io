@@ -1,6 +1,12 @@
 const library = document.querySelector('.library');
 const tools = library.querySelector('.library-tools');
 const [search, filter, order] = tools.querySelectorAll('input, select');
+const random = tools.querySelector('button');
+random.onclick = () => {
+  const links = library.querySelectorAll('li:not([hidden]) a[href]');
+  if (links.length) location.assign(links[Math.floor(Math.random() * links.length)].href);
+};
+
 const empty = library.querySelector('[role="status"]');
 const normalize = text => text.toLowerCase().normalize('NFD').replace(/\p{M}/gu, '').replaceAll('œ', 'oe');
 
@@ -43,6 +49,7 @@ function update() {
     total += matches;
   }
   empty.hidden = total > 0;
+  random.disabled = total === 0;
 }
 
 order.onchange = () => {

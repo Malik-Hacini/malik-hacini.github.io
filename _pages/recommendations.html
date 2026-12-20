@@ -6,10 +6,13 @@ permalink: /recommendations/
 
 <div class="library">
   <div class="library-tools" hidden>
-    <label>
-      {% include icon.html name="search" %}
-      <input type="search" aria-label="Search resources" placeholder="Search titles, authors, topics…">
-    </label>
+    <div class="library-search">
+      <label>
+        {% include icon.html name="search" %}
+        <input type="search" aria-label="Search resources" placeholder="Search resources…">
+      </label>
+      <button type="button" title="Open a random link from the current results">Random</button>
+    </div>
     <select aria-label="Filter resources">
       <option value="">All resources</option>
     </select>
