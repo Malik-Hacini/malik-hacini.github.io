@@ -40,14 +40,14 @@ I gave oral examinations in mathematics to first- and second-year students in th
 
 I create undergraduate mathematics materials that use visual explanations to build intuition.
 
-## Learning Resources recommandations
+## Learning Resources
 
 ### YouTube channels
 
 - [3Blue1Brown](https://www.youtube.com/@3blue1brown)
 - [Mathemaniac](https://www.youtube.com/@mathemaniac)
 - [Morphocular](https://www.youtube.com/@morphocular)
-- [Isomaths]({{ site.author.youtube }})
+- [Isomaths]({{ site.author.youtube }}) is my own channel, heavily inspired by the three above. I start with a visual intuition, then work through the equations to show how each symbol connects to the picture.
 
 ### Mathematics and physics
 
@@ -58,5 +58,7 @@ I create undergraduate mathematics materials that use visual explanations to bui
 
 ### Philosophy of mathematics
 
+- David Bessis, [*Mathematica. Une aventure au cœur de nous-mêmes*](https://www.seuil.com/ouvrage/mathematica-david-bessis/9782021493979)
+- Pierre-Simon Laplace, [*Essai philosophique sur les probabilités*](https://fr.wikisource.org/wiki/Essai_philosophique_sur_les_probabilit%C3%A9s)
 - Henri Poincaré, [*La Science et l’Hypothèse*](https://fr.wikisource.org/wiki/La_Science_et_l%E2%80%99Hypoth%C3%A8se)
 - Henri Poincaré, [*La Valeur de la science*](https://fr.wikisource.org/wiki/La_Valeur_de_la_Science)
