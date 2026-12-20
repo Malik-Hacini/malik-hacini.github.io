@@ -1,5 +1,7 @@
 title: Malik Hacini
-description: Mathematics, research publications and teaching materials by Malik Hacini.
+tagline: Mathematics for Neuroscience and Machine Learning
+description: Malik Hacini studies the geometry and dynamics of learning in neural networks and the brain. Explore his research, publications and teaching materials.
+google_site_verification: ""
 url: https://malik-hacini.github.io
 baseurl: ""
 locale: en
@@ -18,7 +20,7 @@ author:
   youtube: https://www.youtube.com/@Isomaths
 
 include: [_pages]
-exclude: [README.md, LICENSE, Gemfile, Gemfile.lock, vendor]
+exclude: [build.md, README.md, LICENSE, Gemfile, Gemfile.lock, vendor]
 collections:
   publications:
     output: false

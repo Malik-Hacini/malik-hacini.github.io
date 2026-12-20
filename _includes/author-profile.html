@@ -1,10 +1,14 @@
 {% assign author = site.author %}
-<div itemscope itemtype="https://schema.org/Person">
+<div>
   <div class="author__avatar">
-    <img src="{{ author.avatar | prepend: '/images/' | relative_url }}" alt="{{ author.name }}" fetchpriority="high" itemprop="image">
+    <img src="{{ author.avatar | prepend: '/images/' | relative_url }}" alt="{{ author.name }}" fetchpriority="high" width="800" height="800">
   </div>
   <div class="author__content">
-    <p class="author__name" itemprop="name">{{ author.name }}</p>
+    {% if page.url == '/' %}
+      <h1 class="author__name">{{ author.name }}</h1>
+    {% else %}
+      <p class="author__name">{{ author.name }}</p>
+    {% endif %}
     <p class="author__bio">{{ author.bio }}</p>
   </div>
   <blockquote class="author__quote" cite="https://mathoverflow.net/a/44213">
@@ -18,7 +22,7 @@
   <ul class="author__urls">
     <li class="author__email">
       <a href="mailto:{{ author.email }}">{% include icon.html name="email" %}Email</a>
-      <span itemprop="email">{{ author.email }}</span>
+      <span>{{ author.email }}</span>
     </li>
     <li><a href="{{ author.scholar | escape }}">{% include icon.html name="scholar" %}Google Scholar</a></li>
     <li><a href="{{ author.orcid }}">{% include icon.html name="orcid" %}ORCID</a></li>

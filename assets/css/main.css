@@ -127,9 +127,9 @@ li::marker { color: var(--global-link-color); }
 }
 
 .sidebar { font-size: 1.075rem; color: var(--global-text-color-light); }
-.author__avatar img { display: block; width: min(190px, 90%); border-radius: 50%; }
+.author__avatar img { display: block; width: min(190px, 90%); height: auto; border-radius: 50%; }
 .author__content p, .author__affiliation p { margin: .25em 0; }
-.author__content .author__name { font-size: 1.95rem; margin-top: .65em; color: var(--global-text-color); }
+.author__content .author__name { font-size: 1.95rem; margin: .65em 0 .25em; color: var(--global-text-color); }
 .author__quote {
   margin: 1.15em 0;
   padding-left: .85em;
@@ -262,7 +262,7 @@ dd { margin: 0; color: var(--global-text-color-light); }
   .author__quote, .author__affiliation { grid-column: 1 / -1; margin: 0; }
   .author__affiliation { display: flex; flex-wrap: wrap; gap: .3em 1em; }
 
-  .author__content .author__name { font-size: 1.55rem; margin-top: 0; }
+  .author__content .author__name { font-size: 1.55rem; margin: 0; }
   .author__urls {
     grid-column: 1 / -1;
     display: grid;

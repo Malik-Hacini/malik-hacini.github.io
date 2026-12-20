@@ -1,0 +1,61 @@
+{% if page.url == '/' %}
+  {% capture title %}{{ site.title }} | {{ site.tagline }}{% endcapture %}
+{% else %}
+  {% capture title %}{{ page.title }} | {{ site.title }}{% endcapture %}
+{% endif %}
+{% assign description = page.description | default: site.description %}
+{% assign canonical = page.url | absolute_url %}
+{% assign portrait = site.author.avatar | prepend: '/images/' | absolute_url %}
+
+<title>{{ title | escape }}</title>
+<meta name="description" content="{{ description | escape }}">
+<meta name="author" content="{{ site.author.name | escape }}">
+<link rel="canonical" href="{{ canonical | escape }}">
+{% if site.google_site_verification and site.google_site_verification != "" %}
+<meta name="google-site-verification" content="{{ site.google_site_verification | escape }}">
+{% endif %}
+
+<meta property="og:type" content="{% if page.url == '/' %}profile{% else %}website{% endif %}">
+<meta property="og:site_name" content="{{ site.title | escape }}">
+<meta property="og:title" content="{{ title | escape }}">
+<meta property="og:description" content="{{ description | escape }}">
+<meta property="og:url" content="{{ canonical | escape }}">
+<meta property="og:image" content="{{ portrait | escape }}">
+<meta property="og:image:alt" content="Portrait of {{ site.author.name | escape }}">
+<meta name="twitter:card" content="summary">
+
+{% if page.url == '/' %}
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "ProfilePage",
+  "url": {{ canonical | jsonify }},
+  "name": {{ title | jsonify }},
+  "description": {{ description | jsonify }},
+  "isPartOf": {
+    "@type": "WebSite",
+    "name": {{ site.title | jsonify }},
+    "url": {{ canonical | jsonify }}
+  },
+  "mainEntity": {
+    "@type": "Person",
+    "@id": {{ canonical | append: '#malik-hacini' | jsonify }},
+    "name": {{ site.author.name | jsonify }},
+    "url": {{ canonical | jsonify }},
+    "image": {{ portrait | jsonify }},
+    "description": {{ site.author.bio | jsonify }},
+    "affiliation": {
+      "@type": "CollegeOrUniversity",
+      "name": {{ site.author.employer | jsonify }}
+    },
+    "sameAs": [
+      {{ site.author.scholar | jsonify }},
+      {{ site.author.orcid | jsonify }},
+      {{ site.author.github | prepend: 'https://github.com/' | jsonify }},
+      {{ site.author.linkedin | prepend: 'https://www.linkedin.com/in/' | append: '/' | jsonify }},
+      {{ site.author.youtube | jsonify }}
+    ]
+  }
+}
+</script>
+{% endif %}

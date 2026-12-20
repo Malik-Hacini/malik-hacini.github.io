@@ -1,5 +1,6 @@
 ---
 title: Teaching
+description: Mathematics exercises, worked solutions and reading recommendations from Malik Hacini, alongside his teaching experience in Grenoble.
 permalink: /teaching/
 ---
 

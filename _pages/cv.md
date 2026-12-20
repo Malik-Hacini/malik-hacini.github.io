@@ -1,5 +1,6 @@
 ---
 title: Curriculum vitae
+description: Malik Hacini’s education, research experience and teaching in mathematics, including his studies at Sorbonne Université and Grenoble INP – Ensimag. Download his CV.
 permalink: /cv/
 ---
 
