@@ -33,6 +33,11 @@ Mathematics:
     url: https://academic.oup.com/book/45765
 
 Physics:
+  - title: "Scientia Egregia"
+    author: "Scientia Egregia"
+    type: "Channel"
+    tags: ["physique théorique", "theoretical physics", "mathématiques", "mathematics", "vulgarisation scientifique", "science communication", "CEA Saclay", "antoine bourget"]
+    url: "https://www.youtube.com/@antoinebrgt"
   - title: La nature profonde de l'entropie 🌶️
     author: Science4All
     year: 2024
