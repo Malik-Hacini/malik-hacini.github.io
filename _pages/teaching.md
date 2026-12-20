@@ -53,6 +53,7 @@ I gave oral examinations in mathematics to first- and second-year students in th
 ### Philosophy of mathematics
 
 - 2022 · David Bessis, [*Mathematica. Une aventure au cœur de nous-mêmes*](https://www.seuil.com/ouvrage/mathematica-david-bessis/9782021493979)
+- 2010 · William Thurston, [answer to “What’s a mathematician to do?”](https://mathoverflow.net/a/44213) on MathOverflow
 - 1987 · Alexandre Grothendieck, *La Clef des Songes* · Chapters [I–III](https://webusers.imj-prg.fr/~leila.schneps/grothendieckcircle/ClefI-II-III.pdf), [IV–V](https://webusers.imj-prg.fr/~leila.schneps/grothendieckcircle/ClefIV-V.pdf) and [VI](https://webusers.imj-prg.fr/~leila.schneps/grothendieckcircle/ClefVI.pdf)
 - 1983–1986 · Alexandre Grothendieck, [*Récoltes et Semailles*](https://webusers.imj-prg.fr/~leila.schneps/grothendieckcircle/RetSbis.pdf)
 - 1905 · Henri Poincaré, [*La Valeur de la science*](https://fr.wikisource.org/wiki/La_Valeur_de_la_Science)
