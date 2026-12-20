@@ -1,7 +1,7 @@
 <time datetime="2026-12-20">20 December 2026</time>
 
 I’m looking for someone to work with in **summer 2027** on the geometry of neural representations. I am especially inspired by [
-Geometry-aware similarity metrics for neural representations on Riemannian and statistical manifolds](https://arxiv.org/abs/2603.28764) (Cayco-Gajic, Pellegrino) and other approaches for understanding the intrinsic geometry of neural networks. If you’d like to work together, shoot an email: I am available anywhere in the world :)
+Geometry-aware similarity metrics for neural representations on Riemannian and statistical manifolds](https://arxiv.org/abs/2603.28764) (Cayco-Gajic, Pellegrino) and other approaches for geometric interpretability of neural networks. If you’d like to work together, shoot an email: I am available anywhere in the world :)
 
 <time datetime="2026-07-22">22 July 2026</time>
 
