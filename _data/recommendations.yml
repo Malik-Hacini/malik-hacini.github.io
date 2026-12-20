@@ -1,0 +1,83 @@
+YouTube channels:
+  - title: 3Blue1Brown
+    type: Channel
+    url: https://www.youtube.com/@3blue1brown
+  - title: Mathemaniac
+    type: Channel
+    url: https://www.youtube.com/@mathemaniac
+  - title: Morphocular
+    type: Channel
+    url: https://www.youtube.com/@morphocular
+  - title: Isomaths
+    type: Channel
+    url: https://www.youtube.com/@Isomaths
+    note: >-
+      Isomaths is my own channel, heavily inspired by all the beautiful resources on this page.
+      I focus on the transition from deep visual intuition to rigorous and insightful symbolic proofs.
+
+Mathematics and physics:
+  - title: Visual Differential Geometry and Forms
+    author: Tristan Needham
+    year: 2021
+    type: Book
+    url: https://www.vdgf.space/
+  - title: The Road to Reality
+    author: Roger Penrose
+    year: 2004
+    type: Book
+    url: https://www.penguin.co.uk/books/357292/the-road-to-reality-by-roger-penrose/9781446418208
+  - title: Visual Complex Analysis
+    author: Tristan Needham
+    year: 1997
+    type: Book
+    url: https://academic.oup.com/book/45765
+  - title: The Feynman Lectures on Physics
+    author: Richard Feynman, Robert Leighton and Matthew Sands
+    year: 1963–1965
+    type: Book
+    url: https://www.feynmanlectures.caltech.edu/
+
+Philosophy of mathematics:
+  - title: Mathematica. Une aventure au cœur de nous-mêmes
+    author: David Bessis
+    year: 2022
+    type: Book
+    url: https://www.seuil.com/ouvrage/mathematica-david-bessis/9782021493979
+  - title: What’s a mathematician to do?
+    author: William Thurston
+    year: 2010
+    type: Post
+    url: https://mathoverflow.net/a/44213
+  - title: On Proof and Progress in Mathematics
+    author: William Thurston
+    year: 1994
+    type: Essay
+    url: https://arxiv.org/abs/math/9404236
+  - title: La Clef des Songes
+    author: Alexandre Grothendieck
+    year: 1987
+    type: Book
+    chapters:
+      I–III: https://webusers.imj-prg.fr/~leila.schneps/grothendieckcircle/ClefI-II-III.pdf
+      IV–V: https://webusers.imj-prg.fr/~leila.schneps/grothendieckcircle/ClefIV-V.pdf
+      VI: https://webusers.imj-prg.fr/~leila.schneps/grothendieckcircle/ClefVI.pdf
+  - title: Récoltes et Semailles
+    author: Alexandre Grothendieck
+    year: 1983–1986
+    type: Book
+    url: https://webusers.imj-prg.fr/~leila.schneps/grothendieckcircle/RetSbis.pdf
+  - title: La Valeur de la science
+    author: Henri Poincaré
+    year: 1905
+    type: Book
+    url: https://fr.wikisource.org/wiki/La_Valeur_de_la_Science
+  - title: La Science et l’Hypothèse
+    author: Henri Poincaré
+    year: 1902
+    type: Book
+    url: https://fr.wikisource.org/wiki/La_Science_et_l%E2%80%99Hypoth%C3%A8se
+  - title: Essai philosophique sur les probabilités
+    author: Pierre-Simon Laplace
+    year: 1814
+    type: Essay
+    url: https://fr.wikisource.org/wiki/Essai_philosophique_sur_les_probabilit%C3%A9s

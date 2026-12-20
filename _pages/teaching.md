@@ -1,6 +1,6 @@
 ---
 title: Teaching
-description: Mathematics exercises, worked solutions and reading recommendations from Malik Hacini, alongside his teaching experience in Grenoble.
+description: Mathematics exercises and worked solutions from Malik Hacini, alongside his teaching experience in Grenoble.
 permalink: /teaching/
 ---
 
@@ -35,31 +35,5 @@ I prepared and conducted oral examinations (*colles*) for second-year ECG studen
 
 I gave oral examinations in mathematics to first- and second-year students in the ECT preparatory programme.
 
-## Learning Resources
-
-### Mathematics and Physics
-
-#### Videos
-
-- [3Blue1Brown](https://www.youtube.com/@3blue1brown)
-- [Mathemaniac](https://www.youtube.com/@mathemaniac)
-- [Morphocular](https://www.youtube.com/@morphocular)
-- [Isomaths]({{ site.author.youtube }}) is my own channel, heavily inspired by all the beautiful resources on this page. I focus on the transition from deep visual intuition to rigorous and insightful symbolic proofs.
-
-#### Books and Essays
-
-- 2021 · Tristan Needham, [*Visual Differential Geometry and Forms*](https://www.vdgf.space/)
-- 2004 · Roger Penrose, [*The Road to Reality*](https://www.penguin.co.uk/books/357292/the-road-to-reality-by-roger-penrose/9781446418208)
-- 1997 · Tristan Needham, [*Visual Complex Analysis*](https://academic.oup.com/book/45765)
-- 1963–1965 · Richard Feynman, Robert Leighton and Matthew Sands, [*The Feynman Lectures on Physics*](https://www.feynmanlectures.caltech.edu/)
-
-### Philosophy of Mathematics
-
-- 2022 · David Bessis, [*Mathematica. Une aventure au cœur de nous-mêmes*](https://www.seuil.com/ouvrage/mathematica-david-bessis/9782021493979)
-- 2010 · William Thurston, [What’s a mathematician to do?](https://mathoverflow.net/a/44213)
-- 1994 · William Thurston, [*On Proof and Progress in Mathematics*](https://arxiv.org/abs/math/9404236)
-- 1987 · Alexandre Grothendieck, *La Clef des Songes* · Chapters [I–III](https://webusers.imj-prg.fr/~leila.schneps/grothendieckcircle/ClefI-II-III.pdf), [IV–V](https://webusers.imj-prg.fr/~leila.schneps/grothendieckcircle/ClefIV-V.pdf) and [VI](https://webusers.imj-prg.fr/~leila.schneps/grothendieckcircle/ClefVI.pdf)
-- 1983–1986 · Alexandre Grothendieck, [*Récoltes et Semailles*](https://webusers.imj-prg.fr/~leila.schneps/grothendieckcircle/RetSbis.pdf)
-- 1905 · Henri Poincaré, [*La Valeur de la science*](https://fr.wikisource.org/wiki/La_Valeur_de_la_Science)
-- 1902 · Henri Poincaré, [*La Science et l’Hypothèse*](https://fr.wikisource.org/wiki/La_Science_et_l%E2%80%99Hypoth%C3%A8se)
-- 1814 · Pierre-Simon Laplace, [*Essai philosophique sur les probabilités*](https://fr.wikisource.org/wiki/Essai_philosophique_sur_les_probabilit%C3%A9s)
+[Learning resources and recommendations →]({{ '/recommendations/' | relative_url }})
+{: #learning-resources .download }

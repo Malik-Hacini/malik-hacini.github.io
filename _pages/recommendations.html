@@ -1,0 +1,63 @@
+---
+title: Recommendations
+description: Malik Hacini’s selection of channels, books and essays on mathematics, physics and the philosophy of mathematics.
+permalink: /recommendations/
+---
+
+<div class="library">
+  <div class="library-tools" hidden>
+    <label>
+      {% include icon.html name="search" %}
+      <input type="search" aria-label="Search resources" placeholder="Search titles, authors, topics…">
+    </label>
+    <select aria-label="Filter resources">
+      <option value="">All resources</option>
+    </select>
+    <select aria-label="Order within collections">
+      <option value="curated">Curated order</option>
+      <option value="newest">Newest first</option>
+      <option value="oldest">Oldest first</option>
+      <option value="title">Title A–Z</option>
+    </select>
+  </div>
+  <p role="status" hidden>No matches. Try another search or filter.</p>
+
+  {% for group in site.data.recommendations %}
+    <section>
+      <h2>{{ group[0] | escape }} <span>{{ group[1].size }}</span></h2>
+      <ol>
+        {% for item in group[1] %}
+          <li data-type="{{ item.type | escape }}" data-tags="{{ item.tags | join: ' ' | escape }}"
+              data-level="{{ item.level | escape }}" data-year="{{ item.year }}">
+            {% case item.type %}
+              {% when 'Channel', 'Video', 'Playlist' %}{% include icon.html name="youtube" %}
+              {% when 'Book' %}{% include icon.html name="book" %}
+              {% else %}{% include icon.html name="paper" %}
+            {% endcase %}
+            <div>
+              {% if item.url %}
+                <a href="{{ item.url | escape }}">{{ item.title | escape }}</a>
+              {% else %}
+                <strong>{{ item.title | escape }}</strong>
+              {% endif %}
+              {% if item.author %}<small>{{ item.author | escape }}</small>{% endif %}
+              {% if item.chapters %}
+                <small>Chapters
+                  {% for chapter in item.chapters %}
+                    <a href="{{ chapter[1] | escape }}">{{ chapter[0] | escape }}</a>
+                  {% endfor %}
+                </small>
+              {% endif %}
+              {% if item.note %}<p>{{ item.note | escape }}</p>{% endif %}
+            </div>
+            {% if item.year %}<span>{{ item.year }}</span>{% endif %}
+            {% if item.youtube %}
+              <details hidden data-youtube="{{ item.youtube | escape }}"><summary>Watch here</summary></details>
+            {% endif %}
+          </li>
+        {% endfor %}
+      </ol>
+    </section>
+  {% endfor %}
+</div>
+<script src="{{ '/assets/js/recommendations.js' | relative_url }}" defer></script>
