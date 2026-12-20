@@ -25,8 +25,10 @@ template changes. Restart it after editing `_config.yml`.
 - Add resources to `_data/resources.yml` under the relevant subject in display order.
   Include `title`, `type`, `url` (or `chapters`) and `tags` for every entry.
   Tags power search without appearing in the list. Include useful topic names,
-  abbreviations and French or English equivalents. Optional fields are `author`,
-  `year`, `note` and `level`. Set `starred: true` to include an item in Favorites.
+  abbreviations and French or English equivalents. Search already understands
+  format variants like `book`, `books`, `livre` and `livres`. Optional fields are
+  `author`, `year`, `note` and `level`. Set `starred: true` to mark a favorite.
+  Combine keywords like `star books physics` to narrow the results.
 - Replace `files/malik-hacini-cv.pdf` separately when the PDF changes.
 - Add a Markdown file per paper in `_publications/`. Copy an existing record.
   Set `selected: true` to feature it on the homepage. The full list also
