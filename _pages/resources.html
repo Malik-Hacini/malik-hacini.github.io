@@ -13,12 +13,15 @@ permalink: /resources/
       </label>
       <button type="button" title="Open a random link from the current results">Random</button>
     </div>
-    <select aria-label="Order within collections">
-      <option value="curated">Curated order</option>
-      <option value="newest">Newest first</option>
-      <option value="oldest">Oldest first</option>
-      <option value="title">Title A–Z</option>
-    </select>
+    <div class="library-order">
+      {% include icon.html name="sort" %}
+      <select aria-label="Order within collections">
+        <option value="curated">Curated order</option>
+        <option value="newest">Newest first</option>
+        <option value="oldest">Oldest first</option>
+        <option value="title">Title A–Z</option>
+      </select>
+    </div>
   </div>
   <p role="status" hidden>No matches. Try another keyword.</p>
 
@@ -28,7 +31,8 @@ permalink: /resources/
       <ol>
         {% for item in group[1] %}
           <li data-type="{{ item.type | escape }}" data-tags="{{ item.tags | join: ' ' | escape }}"
-              data-level="{{ item.level | escape }}" data-year="{{ item.year }}">
+              data-level="{{ item.level | escape }}" data-year="{{ item.year }}"
+              data-channel="{{ item.channel | escape }}">
             {% case item.type %}
               {% when 'Channel', 'Video', 'Playlist' %}{% include icon.html name="video" %}
               {% when 'Book' %}{% include icon.html name="book" %}

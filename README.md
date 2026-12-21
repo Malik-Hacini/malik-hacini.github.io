@@ -29,6 +29,10 @@ template changes. Restart it after editing `_config.yml`.
   format variants like `book`, `books`, `livre` and `livres`. Optional fields are
   `author`, `year`, `note` and `level`. Set `starred: true` to mark a favorite.
   Combine keywords like `star books physics` to narrow the results.
+  Keep YouTube videos and playlists as separate entries in their channel's
+  section. Set `channel: "@3blue1brown"` to match a channel by its URL path.
+  Without that field, an exact author and channel title match also works.
+  Browsing groups the links, while search lists each match separately.
 - Replace `files/malik-hacini-cv.pdf` separately when the PDF changes.
 - Add a Markdown file per paper in `_publications/`. Copy an existing record.
   Set `selected: true` to feature it on the homepage. The full list also

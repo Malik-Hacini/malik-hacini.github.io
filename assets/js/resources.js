@@ -47,21 +47,43 @@ function matcher(term) {
   return item => item.text.includes(term) || item.text.includes(singular);
 }
 
+function groupByChannel(items) {
+  const channels = new Map();
+  const youtube = items.filter(({ link }) => /(^|\.)youtube\.com$|^youtu\.be$/.test(link.hostname));
+  for (const { row, type, title, link } of youtube) {
+    if (type !== 'Channel') continue;
+    channels.set(link.pathname.replace(/^\/|\/$/g, ''), row);
+    channels.set(title, row);
+  }
+  for (const item of youtube) {
+    if (!['Video', 'Playlist'].includes(item.type)) continue;
+    const { row } = item;
+    const parent = channels.get(row.dataset.channel || row.querySelector('small')?.textContent);
+    if (parent) item.sublist = parent.querySelector('ol') || parent.appendChild(document.createElement('ol'));
+  }
+}
+
 const groups = [...library.querySelectorAll('section')].map(section => {
   const list = section.querySelector('ol');
   const topic = section.querySelector('h2').firstChild.textContent.trim();
   const items = [...list.children].map(row => {
-    const { type, tags, level, year } = row.dataset;
-    const title = row.querySelector('a, strong').textContent;
-    const text = normalize([topic, subjects[topic], type, tags, level, row.textContent].join(' '));
+    const { type, tags, level, year, channel } = row.dataset;
+    const link = row.querySelector('a, strong');
+    const text = normalize([topic, subjects[topic], type, tags, level, channel, row.textContent].join(' '));
     const starred = !!row.querySelector('.favorite');
-    return { row, type, title, year: parseInt(year), text, starred };
+    return { row, link, type, title: link.textContent, year: parseInt(year), text, starred };
   });
+  groupByChannel(items);
   return { section, list, items, count: section.querySelector('h2 span') };
 });
 
 function update() {
-  const matchers = normalize(search.value).split(/\s+/).map(matcher);
+  const query = normalize(search.value);
+  if (Boolean(query) !== searching) {
+    searching = Boolean(query);
+    arrange();
+  }
+  const matchers = query.split(/\s+/).map(matcher);
   let total = 0;
   for (const { section, items, count } of groups) {
     let matches = 0;
@@ -77,7 +99,9 @@ function update() {
   random.disabled = total === 0;
 }
 
-order.onchange = () => {
+// Browse by channel, but search and sort matching resources independently.
+let searching;
+function arrange() {
   for (const { list, items } of groups) {
     const sorted = items.slice();
     if (order.value === 'title') sorted.sort((a, b) => a.title.localeCompare(b.title));
@@ -85,10 +109,13 @@ order.onchange = () => {
       const direction = order.value === 'newest' ? -1 : 1;
       sorted.sort((a, b) => (a.year && b.year) ? direction * (a.year - b.year) : !!b.year - !!a.year);
     }
-    list.append(...sorted.map(item => item.row));
+    for (const { row, sublist } of sorted) {
+      (searching || !sublist ? list : sublist).append(row);
+    }
   }
-};
+}
 
+order.onchange = arrange;
 search.oninput = update;
 tools.hidden = false;
 update();
