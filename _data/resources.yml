@@ -55,6 +55,13 @@ Physics:
     type: Video
     tags: [YouTube, entropy, thermodynamics, statistical mechanics, information theory, thermodynamique, Lê Nguyên Hoang, français]
     url: https://www.youtube.com/watch?v=H71WR50stm4
+  - title: "La géométrie des trous noirs"
+    author: "Scientia Egregia"
+    year: "2024"
+    type: "Video"
+    channel: "@antoinebrgt"
+    tags: ["YouTube", "relativité", "relativity", "relativité générale", "general relativity", "géométrie", "geometry", "trous noirs", "black holes", "trou noir de Schwarzschild", "Schwarzschild black hole", "Schwarzschild geometry", "espace-temps", "spacetime", "vidéo", "video"]
+    url: "https://www.youtube.com/watch?v=8vtaL8XppLU"
   - title: The Road to Reality
     author: Roger Penrose
     year: 2004
