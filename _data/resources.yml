@@ -38,6 +38,12 @@ Mathematics:
     channel: "@3blue1brown"
     tags: ["differential", "equations", "geometry", "matrix", "analysis", "3b1b", "équations différentielles", "video", "vidéo", "vidéos"]
     url: "https://www.youtube.com/playlist?list=PLZHQObOWTQDNPOjrT6KVlfJuKtYTftqH6"
+  - title: "Essence of calculus"
+    author: "3Blue1Brown"
+    type: "Playlist"
+    channel: "@3blue1brown"
+    tags: ["calculus", "calculus essence", "calculus concepts", "derivatives", "integrals", "3Blue1Brown", "YouTube", "YouTube playlist", "analysis"]
+    url: "https://www.youtube.com/playlist?list=PLZHQObOWTQDMsr9K-rj53DwVRMYO3t5Yr"
   - title: Visual Differential Geometry and Forms
     starred: true
     author: Tristan Needham
