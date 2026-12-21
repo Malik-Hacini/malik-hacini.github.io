@@ -106,6 +106,12 @@ Mathematics:
       - {"id": "PFDu9oVAE-g", "title": "Eigenvectors and eigenvalues | Chapter 14, Essence of linear algebra", "tags": ["eigenvectors", "eigenvalues", "characteristic values", "vecteurs propres", "valeurs propres", "éléments propres"]}
       - {"id": "e50Bj7jn9IQ", "title": "A quick trick for computing eigenvalues | Chapter 15, Essence of linear algebra", "tags": ["eigenvalue computation", "eigenvalues", "characteristic equation", "calcul des valeurs propres", "équation caractéristique"]}
       - {"id": "TgKwz5Ikpc8", "title": "Abstract vector spaces | Chapter 16, Essence of linear algebra", "tags": ["abstract vector spaces", "vector space axioms", "abstract vectors", "espaces vectoriels abstraits", "axiomes des espaces vectoriels"]}
+  - title: "Geometry Revealed: A Jacob's Ladder to Modern Higher Geometry"
+    author: Marcel Berger
+    year: 2010
+    type: Book
+    tags: [geometry, géométrie, classical geometry, géométrie classique, differential geometry, géométrie différentielle, Euclidean geometry, géométrie euclidienne, curvature, courbure, surfaces]
+    url: https://link.springer.com/book/10.1007/978-3-540-70997-8
   - title: Visual Complex Analysis
     starred: true
     author: Tristan Needham
