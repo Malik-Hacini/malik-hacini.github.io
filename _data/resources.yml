@@ -26,6 +26,12 @@ Mathematics:
     channel: "@3blue1brown"
     tags: ["YouTube", "information theory", "compression", "intelligence", "data compression", "lossless compression", "compression algorithm", "compression algorithms", "3Blue1Brown", "artificial", "LLM", "AI"]
     url: "https://www.youtube.com/playlist?list=PLQjjvQ4fxJo8"
+  - title: "Central limit theorem"
+    author: "3Blue1Brown"
+    type: "Playlist"
+    channel: "@3blue1brown"
+    tags: ["central limit theorem", "CLT", "théorème central limite", "probability", "probabilités", "statistics", "statistiques", "3Blue1Brown", "YouTube"]
+    url: "https://www.youtube.com/playlist?list=PLZHQObOWTQDOMxJDswBaLu8xBMKxSTvg8"
   - title: Visual Differential Geometry and Forms
     starred: true
     author: Tristan Needham
