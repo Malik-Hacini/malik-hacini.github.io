@@ -54,6 +54,12 @@ Physics:
     channel: "@antoinebrgt"
     tags: ["YouTube", "théorie de Lie", "Lie theory", "Lie groups", "groupes de Lie", "Lie algebras", "algèbres de Lie", "mathematics", "mathématiques", "Scientia Egregia", "@antoinebrgt"]
     url: "https://www.youtube.com/playlist?list=PLMRkEU6bT3apYKcuGc2R7fPUvMOL5sRdS"
+  - title: "Topologie"
+    author: "Scientia Egregia"
+    type: "Playlist"
+    channel: "@antoinebrgt"
+    tags: ["topologie", "topology", "topological spaces", "espaces topologiques", "YouTube", "topologie algébrique"]
+    url: "https://www.youtube.com/playlist?list=PLMRkEU6bT3aq8j-kAc5ZGJM8zyutaxu1T"
   - title: La nature profonde de l'entropie 🌶️
     starred: true
     author: Science4All
