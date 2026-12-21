@@ -32,6 +32,12 @@ Mathematics:
     channel: "@3blue1brown"
     tags: ["central limit theorem", "CLT", "théorème central limite", "probability", "probabilités", "statistics", "statistiques", "3Blue1Brown", "YouTube"]
     url: "https://www.youtube.com/playlist?list=PLZHQObOWTQDOMxJDswBaLu8xBMKxSTvg8"
+  - title: "Differential equations"
+    author: "3Blue1Brown"
+    type: "Playlist"
+    channel: "@3blue1brown"
+    tags: ["differential", "equations", "geometry", "matrix", "analysis", "3b1b", "équations différentielles", "video", "vidéo", "vidéos"]
+    url: "https://www.youtube.com/playlist?list=PLZHQObOWTQDNPOjrT6KVlfJuKtYTftqH6"
   - title: Visual Differential Geometry and Forms
     starred: true
     author: Tristan Needham
