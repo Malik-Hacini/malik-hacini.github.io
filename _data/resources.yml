@@ -48,6 +48,12 @@ Physics:
     type: "Channel"
     tags: ["YouTube", "physique théorique", "theoretical physics", "mathématiques", "mathematics", "vulgarisation scientifique", "science communication", "CEA Saclay", "antoine bourget"]
     url: "https://www.youtube.com/@antoinebrgt"
+  - title: "Théorie de Lie"
+    author: "Scientia Egregia"
+    type: "Playlist"
+    channel: "@antoinebrgt"
+    tags: ["YouTube", "théorie de Lie", "Lie theory", "Lie groups", "groupes de Lie", "Lie algebras", "algèbres de Lie", "mathematics", "mathématiques", "Scientia Egregia", "@antoinebrgt"]
+    url: "https://www.youtube.com/playlist?list=PLMRkEU6bT3apYKcuGc2R7fPUvMOL5sRdS"
   - title: La nature profonde de l'entropie 🌶️
     starred: true
     author: Science4All
