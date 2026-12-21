@@ -26,24 +26,55 @@ Mathematics:
     channel: "@3blue1brown"
     tags: ["YouTube", "information theory", "compression", "intelligence", "data compression", "lossless compression", "compression algorithm", "compression algorithms", "3Blue1Brown", "artificial", "LLM", "AI"]
     url: "https://www.youtube.com/playlist?list=PLQjjvQ4fxJo8"
+    videos:
+      - {"id": "l6DKRf-fAAM", "title": "How to invent entropy | Compression is Intelligence, part 1", "tags": ["entropy", "entropie", "Shannon entropy", "entropie de Shannon", "information entropy", "entropie informationnelle"]}
+      - {"id": "GlYgs6v2YfU", "title": "Cross-entropy: Compression ratios as loss functions | Compression is Intelligence, part 2", "tags": ["cross-entropy", "entropie croisée", "cross entropy loss", "perte d’entropie croisée", "compression ratio", "taux de compression", "loss function", "fonction de perte"]}
+      - {"id": "qbsb9DpdZ6s", "title": "This algorithm changed how I think about compression | Compression is Intelligence, part 3", "tags": ["compression algorithm", "algorithme de compression", "data compression", "compression de données", "compression methods", "méthodes de compression"]}
   - title: "Central limit theorem"
     author: "3Blue1Brown"
     type: "Playlist"
     channel: "@3blue1brown"
     tags: ["central limit theorem", "CLT", "théorème central limite", "probability", "probabilités", "statistics", "statistiques", "3Blue1Brown", "YouTube"]
     url: "https://www.youtube.com/playlist?list=PLZHQObOWTQDOMxJDswBaLu8xBMKxSTvg8"
+    videos:
+      - {"id": "zeJD6dqJ5lo", "title": "But what is the Central Limit Theorem?", "tags": ["central limit theorem", "CLT", "théorème central limite", "TCL", "Gaussian convergence", "convergence en loi"]}
+      - {"id": "cy8r7WSuT1I", "title": "Why π is in the normal distribution (beyond integral tricks)", "tags": ["normal distribution", "Gaussian distribution", "loi normale", "loi de Gauss", "pi in Gaussian density", "intégrale gaussienne", "Gaussian integral"]}
+      - {"id": "IaSGqQa5O-M", "title": "Convolutions | Why X+Y in probability is a beautiful mess", "tags": ["probability convolution", "convolution des lois", "sum of random variables", "somme de variables aléatoires", "density convolution", "convolution de densités"]}
+      - {"id": "d_qvLDhkg00", "title": "A pretty reason why Gaussian + Gaussian = Gaussian", "tags": ["Gaussian sum", "somme de gaussiennes", "normal distribution stability", "stabilité de la loi normale", "Gaussian closure", "somme de lois normales"]}
   - title: "Differential equations"
     author: "3Blue1Brown"
     type: "Playlist"
     channel: "@3blue1brown"
     tags: ["differential", "equations", "geometry", "matrix", "analysis", "3b1b", "équations différentielles", "video", "vidéo", "vidéos"]
     url: "https://www.youtube.com/playlist?list=PLZHQObOWTQDNPOjrT6KVlfJuKtYTftqH6"
+    videos:
+      - {"id": "p_di4Zn4wz4", "title": "Differential equations, a tourist's guide | DE1", "tags": ["ordinary differential equations", "ODE", "équations différentielles ordinaires", "EDO", "derivatives", "dérivées", "differential equation overview", "introduction aux équations différentielles"]}
+      - {"id": "ly4S0oi3Yz8", "title": "But what is a partial differential equation?  | DE2", "tags": ["partial differential equations", "PDE", "équations aux dérivées partielles", "EDP", "partial derivatives", "dérivées partielles", "multivariable functions", "fonctions de plusieurs variables"]}
+      - {"id": "ToIXSwZ1pJU", "title": "Solving the heat equation | DE3", "tags": ["heat equation", "équation de la chaleur", "heat diffusion", "diffusion thermique", "heat conduction", "conduction thermique", "heat equation solutions", "résolution de l’équation de la chaleur"]}
+      - {"id": "r6sGWTCMz2k", "title": "But what is a Fourier series?  From heat flow to drawing with circles | DE4", "tags": ["Fourier series", "séries de Fourier", "heat flow", "flux thermique", "harmonics", "harmoniques", "circular motion", "mouvement circulaire", "Fourier drawing", "dessin par séries de Fourier"]}
+      - {"id": "-j8PzkZ70Lg", "title": "The Physics of Euler's Formula | Laplace Transform Prelude", "tags": ["Euler’s formula", "formule d’Euler", "complex exponentials", "exponentielles complexes", "complex plane", "plan complexe", "oscillations", "oscillations physiques"]}
+      - {"id": "j0wJBEZdwLs", "title": "But what is a Laplace Transform?", "tags": ["Laplace transform", "transformation de Laplace", "transformée de Laplace", "integral transform", "transformation intégrale", "complex frequency", "fréquence complexe"]}
+      - {"id": "FE-hM1kRK4Y", "title": "Why Laplace transforms are so useful", "tags": ["Laplace transforms", "transformées de Laplace", "ODE solving", "résolution des EDO", "algebraic methods", "méthodes algébriques", "linear systems", "systèmes linéaires", "Laplace transform applications", "applications de la transformée de Laplace"]}
+      - {"id": "O85OWBJ2ayo", "title": "How (and why) to raise e to the power of a matrix | DE6", "tags": ["matrix exponential", "exponentielle matricielle", "matrix functions", "fonctions de matrices", "linear systems", "systèmes linéaires", "matrix exponentiation", "exponentiation matricielle"]}
   - title: "Essence of calculus"
     author: "3Blue1Brown"
     type: "Playlist"
     channel: "@3blue1brown"
     tags: ["calculus", "calculus essence", "calculus concepts", "derivatives", "integrals", "3Blue1Brown", "YouTube", "YouTube playlist", "analysis"]
     url: "https://www.youtube.com/playlist?list=PLZHQObOWTQDMsr9K-rj53DwVRMYO3t5Yr"
+    videos:
+      - {"id": "WUvTyaaNkzM", "title": "The essence of calculus", "tags": ["calculus foundations", "differential calculus", "integral calculus", "fondements de l’analyse", "calcul différentiel", "calcul intégral"]}
+      - {"id": "9vKqVkMQHKk", "title": "The paradox of the derivative | Chapter 2, Essence of calculus", "tags": ["derivative paradox", "instantaneous rate of change", "infinitesimal change", "paradoxe de la dérivée", "taux de variation instantané", "infiniment petit"]}
+      - {"id": "S0_qX4VJhMQ", "title": "Derivative formulas through geometry | Chapter 3, Essence of calculus", "tags": ["geometric differentiation", "derivative formulas", "geometric proof", "dérivation géométrique", "formules de dérivation", "démonstration géométrique"]}
+      - {"id": "YG15m2VwSjA", "title": "Visualizing the chain rule and product rule | Chapter 4, Essence of calculus", "tags": ["chain rule", "product rule", "composite functions", "règle de la chaîne", "dérivée d’un produit", "fonctions composées"]}
+      - {"id": "m2MIpDrF7Es", "title": "What's so special about Euler's number e? | Chapter 5, Essence of calculus", "tags": ["Euler’s number", "natural exponential", "nombre d’Euler", "exponentielle naturelle", "constante e"]}
+      - {"id": "qb40J4N1fa4", "title": "Implicit differentiation, what's going on here? | Chapter 6, Essence of calculus", "tags": ["implicit differentiation", "implicit functions", "implicit derivatives", "dérivation implicite", "fonctions implicites", "dérivées implicites"]}
+      - {"id": "kfF40MiS7zA", "title": "Limits, L'Hôpital's rule, and epsilon delta definitions | Chapter 7, Essence of calculus", "tags": ["limits", "L’Hôpital’s rule", "L’Hospital rule", "epsilon-delta definition", "limites", "règle de l’Hôpital", "définition epsilon-delta"]}
+      - {"id": "rfG8ce4nNh0", "title": "Integration and the fundamental theorem of calculus | Chapter 8, Essence of calculus", "tags": ["integration", "fundamental theorem of calculus", "definite integral", "FTC", "intégration", "théorème fondamental de l’analyse", "intégrale définie"]}
+      - {"id": "FnJqaIESC2s", "title": "What does area have to do with slope? | Chapter 9, Essence of calculus", "tags": ["area under a curve", "slope", "area and derivatives", "aire sous une courbe", "pente", "lien aire-dérivée"]}
+      - {"id": "BLkz5LGWihw", "title": "Higher order derivatives | Chapter 10, Essence of calculus", "tags": ["higher-order derivatives", "second derivative", "successive differentiation", "dérivées d’ordre supérieur", "dérivée seconde", "dérivations successives"]}
+      - {"id": "3d6DsjIBzJ4", "title": "Taylor series | Chapter 11, Essence of calculus", "tags": ["Taylor series", "Taylor expansion", "power series", "séries de Taylor", "développement de Taylor", "séries entières"]}
+      - {"id": "CfW845LNObM", "title": "The other way to visualize derivatives | Chapter 12, Essence of calculus", "tags": ["derivative visualization", "geometric derivatives", "graphical differentiation", "visualisation des dérivées", "dérivation géométrique", "dérivation graphique"]}
   - title: Visual Differential Geometry and Forms
     starred: true
     author: Tristan Needham
@@ -58,6 +89,23 @@ Mathematics:
     year: 2016
     tags: ["YouTube", "3b1b", "Grant Sanderson", "linear algebra", "algèbre linéaire", "vectors", "vecteurs", "matrices", "linear transformations", "applications linéaires", "determinants", "eigenvalues", "valeurs propres", "eigenvectors", "vecteurs propres"]
     url: "https://www.youtube.com/playlist?list=PLZHQObOWTQDPD3MizzM2xVFitgF8hE_ab"
+    videos:
+      - {"id": "fNk_zzaMoSs", "title": "Vectors | Chapter 1, Essence of linear algebra", "tags": ["vectors", "vector representation", "vector magnitude", "vecteurs", "norme vectorielle"]}
+      - {"id": "k7RM-ot2NWY", "title": "Linear combinations, span, and basis vectors | Chapter 2, Essence of linear algebra", "tags": ["linear combinations", "span", "basis vectors", "linear span", "combinaisons linéaires", "sous-espace engendré", "base vectorielle"]}
+      - {"id": "kYB8IZa5AuE", "title": "Linear transformations and matrices | Chapter 3, Essence of linear algebra", "tags": ["linear transformations", "transformation matrices", "matrix representation", "applications linéaires", "matrices de transformation"]}
+      - {"id": "XkY2DOUCWMU", "title": "Matrix multiplication as composition | Chapter 4, Essence of linear algebra", "tags": ["matrix multiplication", "matrix composition", "composition of transformations", "produit matriciel", "composition d'applications linéaires"]}
+      - {"id": "rHLEWRxRGiM", "title": "Three-dimensional linear transformations | Chapter 5, Essence of linear algebra", "tags": ["3D linear transformations", "3D transformations", "applications linéaires en 3D"]}
+      - {"id": "Ip3X9LOh2dk", "title": "The determinant | Chapter 6, Essence of linear algebra", "tags": ["determinant", "matrix determinant", "det", "déterminant", "déterminant matriciel"]}
+      - {"id": "uQhTuRlWMxw", "title": "Inverse matrices, column space and null space | Chapter 7, Essence of linear algebra", "tags": ["inverse matrices", "matrix inverse", "column space", "null space", "kernel", "matrice inverse", "espace colonne", "noyau"]}
+      - {"id": "v8VSDg_WQlA", "title": "Nonsquare matrices as transformations between dimensions | Chapter 8, Essence of linear algebra", "tags": ["nonsquare matrices", "rectangular matrices", "dimension-changing transformations", "matrices non carrées", "matrices rectangulaires", "applications linéaires entre dimensions"]}
+      - {"id": "LyGKycYT2v0", "title": "Dot products and duality | Chapter 9, Essence of linear algebra", "tags": ["dot product", "scalar product", "inner product", "duality", "produit scalaire", "dualité vectorielle"]}
+      - {"id": "eu6i7WJeinw", "title": "Cross products | Chapter 10, Essence of linear algebra", "tags": ["cross product", "vector product", "3D cross product", "produit vectoriel"]}
+      - {"id": "BaM7OCEm3G0", "title": "Cross products in the light of linear transformations | Chapter 11, Essence of linear algebra", "tags": ["cross product", "linear transformations", "produit vectoriel", "applications linéaires"]}
+      - {"id": "jBsC34PxzoM", "title": "Cramer's rule, explained geometrically | Chapter 12, Essence of linear algebra", "tags": ["Cramer's rule", "Cramer rule", "geometric determinants", "règle de Cramer", "formules de Cramer", "interprétation géométrique"]}
+      - {"id": "P2LTAUO1TdA", "title": "Change of basis | Chapter 13, Essence of linear algebra", "tags": ["change of basis", "basis transformation", "change-of-basis matrix", "changement de base", "matrice de passage"]}
+      - {"id": "PFDu9oVAE-g", "title": "Eigenvectors and eigenvalues | Chapter 14, Essence of linear algebra", "tags": ["eigenvectors", "eigenvalues", "characteristic values", "vecteurs propres", "valeurs propres", "éléments propres"]}
+      - {"id": "e50Bj7jn9IQ", "title": "A quick trick for computing eigenvalues | Chapter 15, Essence of linear algebra", "tags": ["eigenvalue computation", "eigenvalues", "characteristic equation", "calcul des valeurs propres", "équation caractéristique"]}
+      - {"id": "TgKwz5Ikpc8", "title": "Abstract vector spaces | Chapter 16, Essence of linear algebra", "tags": ["abstract vector spaces", "vector space axioms", "abstract vectors", "espaces vectoriels abstraits", "axiomes des espaces vectoriels"]}
   - title: Visual Complex Analysis
     starred: true
     author: Tristan Needham
@@ -78,12 +126,22 @@ Physics:
     channel: "@antoinebrgt"
     tags: ["YouTube", "théorie de Lie", "Lie theory", "Lie groups", "groupes de Lie", "Lie algebras", "algèbres de Lie", "mathematics", "mathématiques", "Scientia Egregia", "@antoinebrgt"]
     url: "https://www.youtube.com/playlist?list=PLMRkEU6bT3apYKcuGc2R7fPUvMOL5sRdS"
+    videos:
+      - {"id": "AZcQRDCJgxk", "title": "Théorie de Lie, Épisode I : des racines et des poids", "tags": ["root systems", "weight theory", "roots and weights", "systèmes de racines", "poids", "racines et poids"]}
+      - {"id": "v2TZahbPaKY", "title": "Théorie de Lie, Épisode II : la symphonie des sphères", "tags": ["spheres", "spherical geometry", "géométrie sphérique", "sphères", "spherical symmetry", "symétrie sphérique"]}
+      - {"id": "O0Z6bsRzI6w", "title": "Théorie de Lie, Épisode III : les diagrammes de Dynkin", "tags": ["Dynkin diagrams", "Dynkin graphs", "diagrammes de Dynkin", "graphes de Dynkin"]}
   - title: "Topologie"
     author: "Scientia Egregia"
     type: "Playlist"
     channel: "@antoinebrgt"
     tags: ["topologie", "topology", "topological spaces", "espaces topologiques", "YouTube", "topologie algébrique"]
     url: "https://www.youtube.com/playlist?list=PLMRkEU6bT3aq8j-kAc5ZGJM8zyutaxu1T"
+    videos:
+      - {"id": "A9bK6KmjEY4", "title": "Les mathématiques de l'impossible : COHOMOLOGIE", "tags": ["cohomology", "cohomologie", "cohomology theory", "théorie de la cohomologie"]}
+      - {"id": "3D6fQ1fdp1o", "title": "Topologie Algébrique I : le groupe fondamental (et un peu de théorie des nœuds)", "tags": ["fundamental group", "groupe fondamental", "knot theory", "théorie des nœuds"]}
+      - {"id": "Ws4bjDJoARo", "title": "Topologie Algébrique II : Homologie, la théorie", "tags": ["homology", "homologie", "homology theory", "théorie de l’homologie"]}
+      - {"id": "P2_-PSIbgM4", "title": "Topologie Algébrique II : Homologie, les exemples", "tags": ["homology", "homologie", "homology examples", "exemples d’homologie"]}
+      - {"id": "yAs0WRGJC-o", "title": "Cohomologie : une histoire de groupes, d'anneaux et de géométrie", "tags": ["cohomology", "cohomologie", "groups", "groupes", "rings", "anneaux", "geometry", "géométrie"]}
   - title: La nature profonde de l'entropie 🌶️
     starred: true
     author: Science4All

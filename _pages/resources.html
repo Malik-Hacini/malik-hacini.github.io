@@ -65,6 +65,18 @@ permalink: /resources/
                 {% endif %}
               </span>
             {% endif %}
+            {% if item.videos.size > 0 %}
+              <details>
+                <summary>{{ item.videos.size }} video{% if item.videos.size != 1 %}s{% endif %}</summary>
+                <ol>
+                  {% for video in item.videos %}
+                    <li data-tags="{{ video.tags | join: ' ' | escape }}" data-author="{{ video.author | default: item.author | escape }}">
+                      <a href="https://www.youtube.com/watch?v={{ video.id | escape }}">{{ video.title | escape }}</a>
+                    </li>
+                  {% endfor %}
+                </ol>
+              </details>
+            {% endif %}
           </li>
         {% endfor %}
       </ol>

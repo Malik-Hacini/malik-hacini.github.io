@@ -315,6 +315,12 @@ dd { margin: 0; color: var(--global-text-color-light); }
 .library small { display: block; }
 .library small a { margin-left: .5em; }
 .library p { margin: .35em 0 0; }
+.library details { grid-column: 2 / -1; color: var(--global-text-color-light); font-size: .95rem; }
+.library summary { cursor: pointer; width: fit-content; }
+.library summary:hover { color: var(--global-link-color); }
+.library details ol { list-style: decimal; border: 0; padding-left: 1.65em; }
+.library details li:not([hidden]) { display: list-item; padding: .3em 0; }
+.library details li a { font-weight: 450; }
 
 @media (max-width: 950px) {
   #main { grid-template-columns: 26% minmax(0, 1fr); gap: 5%; margin-block: 3rem; }

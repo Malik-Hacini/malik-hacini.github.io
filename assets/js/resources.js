@@ -3,7 +3,7 @@ const tools = library.querySelector('.library-tools');
 const [search, order] = tools.querySelectorAll('input, select');
 const random = tools.querySelector('button');
 random.onclick = () => {
-  const links = library.querySelectorAll('li:not([hidden]) a[href]');
+  const links = library.querySelectorAll('li:not([hidden]) > div a[href]');
   if (links.length) location.assign(links[Math.floor(Math.random() * links.length)].href);
 };
 
@@ -63,17 +63,47 @@ function groupByChannel(items) {
   }
 }
 
+// Keep the numbered list intact. Each video also gets its own search result.
+function indexVideos(items, subject) {
+  const videos = new Map(items.filter(item => item.type === 'Video').map(item => [item.link.href, item]));
+  for (const playlist of items.filter(item => item.type === 'Playlist')) {
+    for (const video of playlist.row.querySelectorAll('details li')) {
+      const link = video.querySelector('a');
+      const { author, tags } = video.dataset;
+      const keywords = normalize([link.textContent, tags].join(' '));
+      playlist.text += ' ' + keywords;
+      let item = videos.get(link.href);
+      if (!item) {
+        const row = document.createElement('li');
+        row.dataset.type = 'Video';
+        const body = document.createElement('div');
+        const byline = document.createElement('small');
+        byline.textContent = [author, link.textContent.includes(playlist.title) ? '' : playlist.title]
+          .filter(Boolean).join(' · ');
+        body.append(link.cloneNode(true), byline);
+        row.append(playlist.row.querySelector('.icon').cloneNode(true), body);
+        item = { row, title: link.textContent, type: 'Video', episode: true, text: subject + ' video youtube' };
+        items.push(item);
+        videos.set(link.href, item);
+      }
+      item.text += ' ' + keywords + ' ' + normalize([author, playlist.title].join(' '));
+    }
+  }
+}
+
 const groups = [...library.querySelectorAll('section')].map(section => {
   const list = section.querySelector('ol');
   const topic = section.querySelector('h2').firstChild.textContent.trim();
+  const subject = normalize([topic, subjects[topic]].join(' '));
   const items = [...list.children].map(row => {
     const { type, tags, level, year, channel } = row.dataset;
     const link = row.querySelector('a, strong');
-    const text = normalize([topic, subjects[topic], type, tags, level, channel, row.textContent].join(' '));
+    const text = normalize([subject, type, tags, level, channel, year, row.querySelector('div').textContent].join(' '));
     const starred = !!row.querySelector('.favorite');
     return { row, link, type, title: link.textContent, year: parseInt(year), text, starred };
   });
   groupByChannel(items);
+  indexVideos(items, subject);
   return { section, list, items, count: section.querySelector('h2 span') };
 });
 
@@ -84,11 +114,14 @@ function update() {
     arrange();
   }
   const matchers = query.split(/\s+/).map(matcher);
+  // A format word can also be part of a topic, e.g. "règle de la chaîne".
+  const phrase = query.includes(' ');
   let total = 0;
   for (const { section, items, count } of groups) {
     let matches = 0;
     for (const item of items) {
-      item.row.hidden = !matchers.every(test => test(item));
+      const found = matchers.every(test => test(item)) || (phrase && item.text.includes(query));
+      item.row.hidden = !found || (!searching && item.episode);
       if (!item.row.hidden) matches++;
     }
     section.hidden = matches === 0;
@@ -109,8 +142,9 @@ function arrange() {
       const direction = order.value === 'newest' ? -1 : 1;
       sorted.sort((a, b) => (a.year && b.year) ? direction * (a.year - b.year) : !!b.year - !!a.year);
     }
-    for (const { row, sublist } of sorted) {
-      (searching || !sublist ? list : sublist).append(row);
+    for (const { row, sublist, episode } of sorted) {
+      if (!searching && episode) row.remove();
+      else (searching || !sublist ? list : sublist).append(row);
     }
   }
 }

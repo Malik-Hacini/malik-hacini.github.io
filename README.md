@@ -33,6 +33,9 @@ template changes. Restart it after editing `_config.yml`.
   section. Set `channel: "@3blue1brown"` to match a channel by its URL path.
   Without that field, an exact author and channel title match also works.
   Browsing groups the links, while search lists each match separately.
+  A playlist's `videos` list contains YouTube `id`, `title`, `tags` and an
+  optional `author` per video. Keep the videos in playback order. Search
+  includes every video's title and tags in the parent playlist automatically.
 - Replace `files/malik-hacini-cv.pdf` separately when the PDF changes.
 - Add a Markdown file per paper in `_publications/`. Copy an existing record.
   Set `selected: true` to feature it on the homepage. The full list also
